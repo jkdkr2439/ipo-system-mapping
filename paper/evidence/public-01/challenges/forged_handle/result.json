@@ -1,0 +1,12 @@
+{
+  "case": "forged_handle",
+  "expected_handoff": false,
+  "declaration_only": true,
+  "aggregate_execution": false,
+  "invocation_scoped": false,
+  "reason": "FOREIGN_OR_FORGED_ARTIFACT",
+  "functional_correct": null,
+  "actual": null,
+  "expected_functional": null,
+  "evidence_events": 4
+}

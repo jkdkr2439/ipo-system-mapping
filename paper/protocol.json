@@ -1,0 +1,40 @@
+{
+  "schema": "ism-paper-protocol/1",
+  "status": "fixed before public campaign",
+  "questions": ["Evidence admission under controlled faults", "Generic invocation API on two public package workflows", "Semantic limits despite valid delivery"],
+  "public_packages": {"packaging": "26.2", "networkx": "3.6.1"},
+  "packaging_cases": [
+    ["1.0", ">=1,<2", true], ["1.5", ">=1,<2", true], ["2.0", ">=1,<2", false],
+    ["0.9", ">=1,<2", false], ["1.2.3", "==1.2.*", true], ["1.3", "==1.2.*", false],
+    ["2.1", "~=2.0", true], ["3.0", "~=2.0", false], ["1.0.post1", ">=1", true],
+    ["1.0a1", ">=1", false], ["1.0+local", "==1.0", true], ["1.2", "!=1.2", false]
+  ],
+  "graph_cases": [
+    [2,0,1], [3,0,2], [4,3,0], [5,1,4], [6,2,5], [7,6,1],
+    [8,0,7], [9,4,4], [10,7,2], [11,1,10], [12,11,0], [13,3,9]
+  ],
+  "challenge_cases": [
+    {"id":"valid", "expected_handoff":true},
+    {"id":"repeat_consumer", "expected_handoff":true},
+    {"id":"equal_independent_outputs", "expected_handoff":true},
+    {"id":"producer_only", "expected_handoff":false},
+    {"id":"raw_replacement", "expected_handoff":false},
+    {"id":"foreign_session", "expected_handoff":false},
+    {"id":"forged_handle", "expected_handoff":false},
+    {"id":"wrong_data_port", "expected_handoff":false},
+    {"id":"mutated_payload", "expected_handoff":false},
+    {"id":"argument_override", "expected_handoff":false},
+    {"id":"stale_after_execution", "expected_handoff":false},
+    {"id":"unobserved_consumer", "expected_handoff":false},
+    {"id":"consumer_exception", "expected_handoff":false},
+    {"id":"truncated_consumer", "expected_handoff":false},
+    {"id":"semantic_ignore", "expected_handoff":true, "expected_functional":false}
+  ],
+  "policies": {
+    "declaration_only": "Admit a declared edge without execution evidence; deliberately weak ablation.",
+    "aggregate_execution": "Admit if source lines of both endpoints executed somewhere in this case, ignoring identity, completion, source freshness and session.",
+    "invocation_scoped": "Replay successful argument-bound invocations under fresh source and map contracts."
+  },
+  "oracle_scope": "Authored predicates for these finite scenarios, not independent scientific ground truth or random samples.",
+  "not_measured": ["developer productivity", "LLM repair accuracy", "tokens", "performance superiority", "full project coverage", "semantic correctness from delivery alone"]
+}

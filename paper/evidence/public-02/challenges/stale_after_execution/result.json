@@ -1,0 +1,12 @@
+{
+  "case": "stale_after_execution",
+  "expected_handoff": false,
+  "declaration_only": true,
+  "aggregate_execution": true,
+  "invocation_scoped": false,
+  "reason": "STALE_SOURCE",
+  "functional_correct": true,
+  "actual": 6,
+  "expected_functional": null,
+  "evidence_events": 5
+}

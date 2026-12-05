@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "checks": {
+    "campaigns_pass": true,
+    "code_immutable": true,
+    "same_evaluated_implementation": true,
+    "fifteen_challenges": true,
+    "strict_confusion": true,
+    "weak_policy_false_admissions": true,
+    "public_workflows": true,
+    "guarded_workflows": true,
+    "seven_guard_cases": true,
+    "quarantine_blocks": true,
+    "replayed": true,
+    "replayed_code_current": true,
+    "author_metadata": true,
+    "ten_pages": true,
+    "resolved_placeholders": true,
+    "seven_references": true,
+    "paper_privacy_scan": true,
+    "current_visual_review": true,
+    "rendered_all_pages": true
+  },
+  "pdf_sha256": "0615757eaf037710473129b7a256eedf69c81e53469177e3ea8f0a74a62d9fbc",
+  "page_count": 10,
+  "visual_review": {
+    "method": "All ten Poppler-rendered pages were opened and visually inspected by the assistant.",
+    "findings": "All ten final pages and all three standalone figures inspected. No clipped labels, overlapping text, orphaned fragments or broken table rows observed. Georgia/Arial, restrained navy/teal, running furniture and tables match the reference design tokens. Results chart is derived from saved counts; links remain readable. White space is intentional at section boundaries.",
+    "page_image_sha256": {
+      "page-01.png": "a1bb14e46c9268d120725328bf362202be60632491cd031d092bdd1efd03f67b",
+      "page-02.png": "4832378d78d0414bec0effd23505d09ba6c9ee17ee108d6a49314e428d78ebed",
+      "page-03.png": "4f9c06732ccd57d834f5780cbca416c2ce59bdc90ea7affbe53e135878eed964",
+      "page-04.png": "20b6094b981a398016103b00448dd02db5ab1b35e7a826b90b0f4e05c83c9259",
+      "page-05.png": "fcb15d1749b54b2c374fc0450bfb588257a0ed0f874b9991be87cbdd23e5d9db",
+      "page-06.png": "2e8b9dccba7382814aa4ee307a437e7a3e1b863552f8f812ad391f7db6e255db",
+      "page-07.png": "1ea6a27f2b035cbf0e399be798c0728fc4db95582a44bbff7e35c389da683ba5",
+      "page-08.png": "f822edc32994209cc5ec8869e6c94616dbabb654c599f679ef64da82ca6ae1a8",
+      "page-09.png": "42a5cb1278a8beb700e5926bc9bb1a3eae778a075558559a4f7cf748533e8950",
+      "page-10.png": "bf61c57e72ac75f1f561ac6a1f1e049d09dfb9887c82f601fe4fbbd59fb7b3b7"
+    }
+  },
+  "scope": "Finite authored cases and same-machine reproduction; not independent scientific replication or a universal privacy guarantee."
+}

@@ -1,0 +1,18 @@
+{
+  "case": "wrong_condition_frame",
+  "expected_accept": false,
+  "accepted": false,
+  "reason": "CONDITION_FRAME",
+  "quarantine_blocked": null,
+  "condition_results": [
+    {
+      "process": "P0001",
+      "invocation": "53e34551d50143c1a18bda782d1db9df:0",
+      "artifact": "076b4774e3651929092fd7576f2472c414800ed4cc0c4343009402a2788508e1",
+      "conditions": [],
+      "status": "NOT_REQUESTED"
+    }
+  ],
+  "source_envelope_files": 2,
+  "mapped_ast_files": 1
+}

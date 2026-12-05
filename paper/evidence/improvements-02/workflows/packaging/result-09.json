@@ -1,0 +1,15 @@
+{
+  "subject": "packaging",
+  "case": 9,
+  "input": [
+    "1.0a1",
+    ">=1",
+    false
+  ],
+  "expected": false,
+  "actual": false,
+  "functional_correct": true,
+  "handoff": "SATISFIED",
+  "guarded_status": "SATISFIED",
+  "events": 3
+}

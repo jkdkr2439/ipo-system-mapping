@@ -1,0 +1,69 @@
+{
+  "schema": "ism-static/1",
+  "commit": null,
+  "files": {
+    "src/workflow.py": "4381bca1a4887bcedb03523799f61a85de9af7136df49af13ee99c652d062b68"
+  },
+  "symbols": {
+    "src/workflow.py::produce": {
+      "id": "src/workflow.py::produce",
+      "file": "src/workflow.py",
+      "symbol": "produce",
+      "start": 2,
+      "end": 3,
+      "parameters": [
+        "value"
+      ],
+      "calls": [],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "0dd7ca403e51fa2c30183b092b9191fc41bc7a10745e0f63ad444ccc24e99b81"
+    },
+    "src/workflow.py::consume": {
+      "id": "src/workflow.py::consume",
+      "file": "src/workflow.py",
+      "symbol": "consume",
+      "start": 6,
+      "end": 9,
+      "parameters": [
+        "value",
+        "ignore",
+        "fail"
+      ],
+      "calls": [
+        {
+          "expression": "ValueError",
+          "line": 7
+        }
+      ],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "dcc3e540dc119cbd214e64d2651afcc7f37ffead669d88eeef3ecebf93069026"
+    },
+    "src/workflow.py::unrelated": {
+      "id": "src/workflow.py::unrelated",
+      "file": "src/workflow.py",
+      "symbol": "unrelated",
+      "start": 12,
+      "end": 13,
+      "parameters": [
+        "value"
+      ],
+      "calls": [],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "62d5fdbc60b84c09bc40263f531f11770df5cf6ee1bade520d9df0da80215cc2"
+    }
+  },
+  "unresolved_calls": [
+    {
+      "caller": "src/workflow.py::consume",
+      "expression": "ValueError",
+      "line": 7,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    }
+  ],
+  "parse_errors": [],
+  "source_digest": "fb0b4d456b68b53e7e2e2eafd5fd03dfd084a2eb90257b2644d00d0863e7022e",
+  "scope": "AST symbols/call expressions; dynamic dispatch, aliasing and semantic data flow are unresolved."
+}

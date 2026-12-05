@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="486" height="153" preserveAspectRatio="xMinYMin meet" viewBox="0 0 486 153" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="486" height="153"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-153)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="140" style="font-family: Sans-Bold; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,280) scale(1,-1)">Unsupported admissions among 11 refusal cases</text>
+			<text x="0" y="109" style="font-family: Sans; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,218) scale(1,-1)">Declaration only</text>
+			<rect x="145" y="104" width="302" height="19" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="145" y="104" width="302.0" height="19" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="460" y="109" style="font-family: Sans-Bold; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,218) scale(1,-1)">11</text>
+			<text x="0" y="77" style="font-family: Sans; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,154) scale(1,-1)">Aggregate execution</text>
+			<rect x="145" y="72" width="302" height="19" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="145" y="72" width="192.1818181818182" height="19" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="460" y="77" style="font-family: Sans-Bold; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,154) scale(1,-1)">7</text>
+			<text x="0" y="45" style="font-family: Sans; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,90) scale(1,-1)">Invocation scoped</text>
+			<rect x="145" y="40" width="302" height="19" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<path d="M 145,40 L 145,59 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<text x="460" y="45" style="font-family: Sans-Bold; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,90) scale(1,-1)">0</text>
+			<text x="0" y="12" style="font-family: Sans; font-size: 8px;fill: rgb(38%,46%,50%); stroke:none;" transform="translate(0,24) scale(1,-1)">All three policies also admit the four positive cases. Fixed, authored cases only.</text>
+		</g>
+	</g>
+</svg>

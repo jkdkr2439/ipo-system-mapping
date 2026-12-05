@@ -1,0 +1,34 @@
+{
+  "case": "ignored_input",
+  "expected_accept": false,
+  "accepted": false,
+  "reason": "OUTPUT_CONDITION_FAILED",
+  "quarantine_blocked": null,
+  "condition_results": [
+    {
+      "process": "P0001",
+      "invocation": "696884e05e23437e99b02ef4a01071ac:0",
+      "artifact": "eefef171a062e6897d9a2806007c6bcd9475368c615568adcc93b36563fa3d85",
+      "conditions": [],
+      "status": "NOT_REQUESTED"
+    },
+    {
+      "process": "P0002",
+      "invocation": "696884e05e23437e99b02ef4a01071ac:1",
+      "artifact": "a331ed4d5e67f535fb3922ce8afbe2d47cb44835096890946e430a9d6d6f9e14",
+      "conditions": [
+        {
+          "id": "equals",
+          "frame": "integer-record/1",
+          "symbol": "equals_expected",
+          "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+          "expected_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "status": "FAILED"
+        }
+      ],
+      "status": "FAILED"
+    }
+  ],
+  "source_envelope_files": 2,
+  "mapped_ast_files": 1
+}

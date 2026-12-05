@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "files_scanned": 975,
+  "findings": [],
+  "scope": "Text, filenames, PDF text and object metadata/actions, SVG resources, PNG metadata and archive structure. Pattern-based review, not proof of absence of all secrets.",
+  "replayed_source_unchanged": true,
+  "reproduction_status": "PASS"
+}

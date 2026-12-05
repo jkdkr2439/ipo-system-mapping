@@ -1,0 +1,25 @@
+{
+  "subject": "networkx",
+  "case": 2,
+  "input": [
+    4,
+    3,
+    0
+  ],
+  "expected": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "actual": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "functional_correct": true,
+  "handoff": "SATISFIED",
+  "guarded_status": "NOT_REQUESTED",
+  "events": 5
+}

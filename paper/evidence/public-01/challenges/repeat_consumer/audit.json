@@ -1,0 +1,36 @@
+{
+  "schema": "ism-invocation-audit/2",
+  "map": "256d27a8d0e35dca0c6ea9d821968124f3854fbd92f2b9b4fcd6db3db583170d",
+  "source_digest": "fb0b4d456b68b53e7e2e2eafd5fd03dfd084a2eb90257b2644d00d0863e7022e",
+  "edges": {
+    "E0001": {
+      "status": "INVOCATION_WITNESSED",
+      "witnesses": [
+        {
+          "producer": "92631a4209ee4899b211db66fef217ac:0",
+          "consumer": "92631a4209ee4899b211db66fef217ac:1",
+          "artifact": "229aab94434f4aeb171143b316410cccdc5f8e8a2efb8be8afb7498e0e376e90",
+          "argument": "value"
+        },
+        {
+          "producer": "92631a4209ee4899b211db66fef217ac:0",
+          "consumer": "92631a4209ee4899b211db66fef217ac:2",
+          "artifact": "229aab94434f4aeb171143b316410cccdc5f8e8a2efb8be8afb7498e0e376e90",
+          "argument": "value"
+        }
+      ]
+    }
+  },
+  "required_edges": [
+    "E0001"
+  ],
+  "missing_required_edges": [],
+  "unfinished_calls": [],
+  "refusals": [],
+  "status": "SATISFIED",
+  "limits": [
+    "Trusted adapter and projections; no authenticated evidence.",
+    "Argument delivery is not semantic dependence.",
+    "Current-thread sequential calls only; observed regions are not branch coverage."
+  ]
+}

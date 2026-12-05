@@ -1,0 +1,2932 @@
+{
+  "schema": "ism-static/1",
+  "commit": null,
+  "files": {
+    "networkx/generators/classic.py": "5b37b2f8f97a466f842d8ca0da521bd25159031cb046be62431bfbce8dddf419",
+    "networkx/algorithms/shortest_paths/generic.py": "fbbc08aaa0d6792732f1bad816476debc9eec644a05d5b35897730196a016405"
+  },
+  "symbols": {
+    "networkx/generators/classic.py::_tree_edges": {
+      "id": "networkx/generators/classic.py::_tree_edges",
+      "file": "networkx/generators/classic.py",
+      "symbol": "_tree_edges",
+      "start": 51,
+      "end": 66,
+      "parameters": [
+        "n",
+        "r"
+      ],
+      "calls": [
+        {
+          "expression": "iter",
+          "line": 56
+        },
+        {
+          "expression": "range",
+          "line": 56
+        },
+        {
+          "expression": "next",
+          "line": 57
+        },
+        {
+          "expression": "parents.pop",
+          "line": 59
+        },
+        {
+          "expression": "range",
+          "line": 60
+        },
+        {
+          "expression": "next",
+          "line": 62
+        },
+        {
+          "expression": "parents.append",
+          "line": 63
+        }
+      ],
+      "attribute_reads": [
+        "parents.append",
+        "parents.pop"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "b8883fca1be23432b961ab76c49f0b59078bf101a6137a49dff1b5aae6875ec8"
+    },
+    "networkx/generators/classic.py::full_rary_tree": {
+      "id": "networkx/generators/classic.py::full_rary_tree",
+      "file": "networkx/generators/classic.py",
+      "symbol": "full_rary_tree",
+      "start": 70,
+      "end": 104,
+      "parameters": [
+        "r",
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 102
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 103
+        },
+        {
+          "expression": "_tree_edges",
+          "line": 103
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "0915945e019773b8ae77bde0f9bfb610291df36381188cfaec70f339a775ef4d"
+    },
+    "networkx/generators/classic.py::kneser_graph": {
+      "id": "networkx/generators/classic.py::kneser_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "kneser_graph",
+      "start": 108,
+      "end": 151,
+      "parameters": [
+        "n",
+        "k"
+      ],
+      "calls": [
+        {
+          "expression": "NetworkXError",
+          "line": 137
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 139
+        },
+        {
+          "expression": "nx.Graph",
+          "line": 141
+        },
+        {
+          "expression": "list",
+          "line": 143
+        },
+        {
+          "expression": "itertools.combinations",
+          "line": 143
+        },
+        {
+          "expression": "range",
+          "line": 143
+        },
+        {
+          "expression": "G.add_nodes_from",
+          "line": 146
+        },
+        {
+          "expression": "set",
+          "line": 148
+        },
+        {
+          "expression": "range",
+          "line": 148
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 150
+        },
+        {
+          "expression": "comb",
+          "line": 150
+        },
+        {
+          "expression": "set",
+          "line": 150
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from",
+        "G.add_nodes_from",
+        "itertools.combinations",
+        "nx.Graph"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "cdbfc05094241abb6295004ce32733170c03003f1478ad2b25eaf3814695343e"
+    },
+    "networkx/generators/classic.py::balanced_tree": {
+      "id": "networkx/generators/classic.py::balanced_tree",
+      "file": "networkx/generators/classic.py",
+      "symbol": "balanced_tree",
+      "start": 155,
+      "end": 201,
+      "parameters": [
+        "r",
+        "h",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "full_rary_tree",
+          "line": 201
+        }
+      ],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "e0ec13b74c9cd20b10a4b394871a32bb48bf014777a8d3ac2f82a4feafd77339"
+    },
+    "networkx/generators/classic.py::barbell_graph": {
+      "id": "networkx/generators/classic.py::barbell_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "barbell_graph",
+      "start": 205,
+      "end": 274,
+      "parameters": [
+        "m1",
+        "m2",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "NetworkXError",
+          "line": 250
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 252
+        },
+        {
+          "expression": "complete_graph",
+          "line": 255
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 256
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 257
+        },
+        {
+          "expression": "G.add_nodes_from",
+          "line": 260
+        },
+        {
+          "expression": "range",
+          "line": 260
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 262
+        },
+        {
+          "expression": "pairwise",
+          "line": 262
+        },
+        {
+          "expression": "range",
+          "line": 262
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 265
+        },
+        {
+          "expression": "range",
+          "line": 266
+        },
+        {
+          "expression": "range",
+          "line": 266
+        },
+        {
+          "expression": "G.add_edge",
+          "line": 270
+        },
+        {
+          "expression": "G.add_edge",
+          "line": 272
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edge",
+        "G.add_edges_from",
+        "G.add_nodes_from",
+        "G.is_directed"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "a0450d9a0050c812c156bed90f7e2e53208226d3fe03a9277be383b9fa05f176"
+    },
+    "networkx/generators/classic.py::binomial_tree": {
+      "id": "networkx/generators/classic.py::binomial_tree",
+      "file": "networkx/generators/classic.py",
+      "symbol": "binomial_tree",
+      "start": 278,
+      "end": 312,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "nx.empty_graph",
+          "line": 303
+        },
+        {
+          "expression": "range",
+          "line": 306
+        },
+        {
+          "expression": "G.edges",
+          "line": 308
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 309
+        },
+        {
+          "expression": "G.add_edge",
+          "line": 310
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edge",
+        "G.add_edges_from",
+        "G.edges",
+        "nx.empty_graph"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "3cdc7b4a642e315abbb84151eba8d7b0a6fa033fb89cc9e12aafe8f229ad0445"
+    },
+    "networkx/generators/classic.py::complete_graph": {
+      "id": "networkx/generators/classic.py::complete_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "complete_graph",
+      "start": 317,
+      "end": 360,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 353
+        },
+        {
+          "expression": "len",
+          "line": 354
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 355
+        },
+        {
+          "expression": "itertools.permutations",
+          "line": 356
+        },
+        {
+          "expression": "itertools.combinations",
+          "line": 358
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 359
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from",
+        "G.is_directed",
+        "itertools.combinations",
+        "itertools.permutations"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "213af7d6d14ee2ce8db92c28a49254bd272e26bd4009d6301ee8c3b9e0a6a34c"
+    },
+    "networkx/generators/classic.py::circular_ladder_graph": {
+      "id": "networkx/generators/classic.py::circular_ladder_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "circular_ladder_graph",
+      "start": 364,
+      "end": 380,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "ladder_graph",
+          "line": 377
+        },
+        {
+          "expression": "G.add_edge",
+          "line": 378
+        },
+        {
+          "expression": "G.add_edge",
+          "line": 379
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edge"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "dabd5aa57ed4b27b1e0ac8e54eb909b7757f7dc40d7491e9b43dc979de9d1753"
+    },
+    "networkx/generators/classic.py::circulant_graph": {
+      "id": "networkx/generators/classic.py::circulant_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "circulant_graph",
+      "start": 384,
+      "end": 453,
+      "parameters": [
+        "n",
+        "offsets",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 450
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 451
+        },
+        {
+          "expression": "range",
+          "line": 451
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 452
+        },
+        {
+          "expression": "range",
+          "line": 452
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "4852261564f0c24fe7cd0aaf060327c76f122f55b6da695bacdbe8fcd85067d9"
+    },
+    "networkx/generators/classic.py::cycle_graph": {
+      "id": "networkx/generators/classic.py::cycle_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "cycle_graph",
+      "start": 458,
+      "end": 485,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 483
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 484
+        },
+        {
+          "expression": "pairwise",
+          "line": 484
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "d23607245375252780e9b3c85146e0a111692978aaa5ff55769a2599ead69d8e"
+    },
+    "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph": {
+      "id": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "dorogovtsev_goltsev_mendes_graph",
+      "start": 489,
+      "end": 561,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "NetworkXError",
+          "line": 543
+        },
+        {
+          "expression": "empty_graph",
+          "line": 545
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 546
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 547
+        },
+        {
+          "expression": "G.is_multigraph",
+          "line": 548
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 549
+        },
+        {
+          "expression": "G.add_edge",
+          "line": 551
+        },
+        {
+          "expression": "range",
+          "line": 553
+        },
+        {
+          "expression": "G.edges",
+          "line": 555
+        },
+        {
+          "expression": "new_edges.append",
+          "line": 556
+        },
+        {
+          "expression": "new_edges.append",
+          "line": 557
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 560
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edge",
+        "G.add_edges_from",
+        "G.edges",
+        "G.is_directed",
+        "G.is_multigraph",
+        "new_edges.append"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "dbabcdac416ab9fc5483d0194b01f5e4840b0412605311957f7843659556ab71"
+    },
+    "networkx/generators/classic.py::empty_graph": {
+      "id": "networkx/generators/classic.py::empty_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "empty_graph",
+      "start": 566,
+      "end": 660,
+      "parameters": [
+        "n",
+        "create_using",
+        "default"
+      ],
+      "calls": [
+        {
+          "expression": "default",
+          "line": 648
+        },
+        {
+          "expression": "isinstance",
+          "line": 649
+        },
+        {
+          "expression": "create_using",
+          "line": 650
+        },
+        {
+          "expression": "hasattr",
+          "line": 651
+        },
+        {
+          "expression": "TypeError",
+          "line": 652
+        },
+        {
+          "expression": "create_using.clear",
+          "line": 655
+        },
+        {
+          "expression": "G.add_nodes_from",
+          "line": 659
+        }
+      ],
+      "attribute_reads": [
+        "G.add_nodes_from",
+        "create_using.clear"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "0659c424a1fcfd0a1efe639eba18443cf6c8a1c5b7873a6d0c4505299d0c979a"
+    },
+    "networkx/generators/classic.py::ladder_graph": {
+      "id": "networkx/generators/classic.py::ladder_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "ladder_graph",
+      "start": 664,
+      "end": 683,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 677
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 678
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 679
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 680
+        },
+        {
+          "expression": "pairwise",
+          "line": 680
+        },
+        {
+          "expression": "range",
+          "line": 680
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 681
+        },
+        {
+          "expression": "pairwise",
+          "line": 681
+        },
+        {
+          "expression": "range",
+          "line": 681
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 682
+        },
+        {
+          "expression": "range",
+          "line": 682
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from",
+        "G.is_directed"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "dfc003e14728ee20aade16bee428b28c047a1334f4bce8251dc13bc6f15c16c3"
+    },
+    "networkx/generators/classic.py::lollipop_graph": {
+      "id": "networkx/generators/classic.py::lollipop_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "lollipop_graph",
+      "start": 688,
+      "end": 750,
+      "parameters": [
+        "m",
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "len",
+          "line": 725
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 727
+        },
+        {
+          "expression": "isinstance",
+          "line": 730
+        },
+        {
+          "expression": "isinstance",
+          "line": 730
+        },
+        {
+          "expression": "list",
+          "line": 731
+        },
+        {
+          "expression": "range",
+          "line": 731
+        },
+        {
+          "expression": "len",
+          "line": 732
+        },
+        {
+          "expression": "complete_graph",
+          "line": 735
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 736
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 737
+        },
+        {
+          "expression": "G.add_nodes_from",
+          "line": 740
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 742
+        },
+        {
+          "expression": "pairwise",
+          "line": 742
+        },
+        {
+          "expression": "len",
+          "line": 744
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 745
+        },
+        {
+          "expression": "G.add_edge",
+          "line": 749
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edge",
+        "G.add_edges_from",
+        "G.add_nodes_from",
+        "G.is_directed",
+        "numbers.Integral"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "2d4c221a31edff075d6753aed75b4f3457aebd820f3f3b3fd8ddc01929a18500"
+    },
+    "networkx/generators/classic.py::null_graph": {
+      "id": "networkx/generators/classic.py::null_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "null_graph",
+      "start": 754,
+      "end": 761,
+      "parameters": [
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 760
+        }
+      ],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "f7d190a27a1e3c6337dcbf527b2c0c34f34d24cb0b2e345bda2dc5822ee31879"
+    },
+    "networkx/generators/classic.py::path_graph": {
+      "id": "networkx/generators/classic.py::path_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "path_graph",
+      "start": 766,
+      "end": 787,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 785
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 786
+        },
+        {
+          "expression": "pairwise",
+          "line": 786
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "55ee74b7a28b1b3ea938550c4261f9cf8c6d0e9a209d36247c1a7525b4324fb7"
+    },
+    "networkx/generators/classic.py::star_graph": {
+      "id": "networkx/generators/classic.py::star_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "star_graph",
+      "start": 792,
+      "end": 851,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "isinstance",
+          "line": 844
+        },
+        {
+          "expression": "nodes.append",
+          "line": 845
+        },
+        {
+          "expression": "int",
+          "line": 845
+        },
+        {
+          "expression": "empty_graph",
+          "line": 846
+        },
+        {
+          "expression": "len",
+          "line": 848
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 850
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from",
+        "nodes.append",
+        "numbers.Integral"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "6c707f7e7feae7e5daeb45bc99cd5a15cc6012cbbbd7eccf5039458835ff86e2"
+    },
+    "networkx/generators/classic.py::tadpole_graph": {
+      "id": "networkx/generators/classic.py::tadpole_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "tadpole_graph",
+      "start": 856,
+      "end": 913,
+      "parameters": [
+        "m",
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "len",
+          "line": 897
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 899
+        },
+        {
+          "expression": "isinstance",
+          "line": 902
+        },
+        {
+          "expression": "isinstance",
+          "line": 902
+        },
+        {
+          "expression": "list",
+          "line": 903
+        },
+        {
+          "expression": "range",
+          "line": 903
+        },
+        {
+          "expression": "cycle_graph",
+          "line": 906
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 907
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 908
+        },
+        {
+          "expression": "nx.add_path",
+          "line": 911
+        },
+        {
+          "expression": "list",
+          "line": 911
+        }
+      ],
+      "attribute_reads": [
+        "G.is_directed",
+        "numbers.Integral",
+        "nx.add_path"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "12599b5332661d6415dcfccd51364733b939517ea1b723f37180fbea950fa60c"
+    },
+    "networkx/generators/classic.py::trivial_graph": {
+      "id": "networkx/generators/classic.py::trivial_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "trivial_graph",
+      "start": 917,
+      "end": 926,
+      "parameters": [
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 925
+        }
+      ],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "5356b881de1f12fa5518cfbe4f4c36267c9e283896ae706d482b633fd1dacb3b"
+    },
+    "networkx/generators/classic.py::turan_graph": {
+      "id": "networkx/generators/classic.py::turan_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "turan_graph",
+      "start": 930,
+      "end": 964,
+      "parameters": [
+        "n",
+        "r"
+      ],
+      "calls": [
+        {
+          "expression": "NetworkXError",
+          "line": 960
+        },
+        {
+          "expression": "complete_multipartite_graph",
+          "line": 963
+        }
+      ],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "d6224d0173aeb803bd9d71f2160238ef22aba922c698ef9022e69e4cca2afc7b"
+    },
+    "networkx/generators/classic.py::wheel_graph": {
+      "id": "networkx/generators/classic.py::wheel_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "wheel_graph",
+      "start": 969,
+      "end": 1000,
+      "parameters": [
+        "n",
+        "create_using"
+      ],
+      "calls": [
+        {
+          "expression": "empty_graph",
+          "line": 991
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 992
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 993
+        },
+        {
+          "expression": "len",
+          "line": 995
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 997
+        },
+        {
+          "expression": "len",
+          "line": 998
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 999
+        },
+        {
+          "expression": "pairwise",
+          "line": 999
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from",
+        "G.is_directed"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "21c035b0c8da88b9e1a774ec70d47b2802279cab99ea33011433ef24e039fa70"
+    },
+    "networkx/generators/classic.py::complete_multipartite_graph": {
+      "id": "networkx/generators/classic.py::complete_multipartite_graph",
+      "file": "networkx/generators/classic.py",
+      "symbol": "complete_multipartite_graph",
+      "start": 1004,
+      "end": 1091,
+      "parameters": [],
+      "calls": [
+        {
+          "expression": "Graph",
+          "line": 1064
+        },
+        {
+          "expression": "len",
+          "line": 1066
+        },
+        {
+          "expression": "pairwise",
+          "line": 1071
+        },
+        {
+          "expression": "itertools.accumulate",
+          "line": 1071
+        },
+        {
+          "expression": "range",
+          "line": 1072
+        },
+        {
+          "expression": "any",
+          "line": 1076
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 1077
+        },
+        {
+          "expression": "enumerate",
+          "line": 1082
+        },
+        {
+          "expression": "G.add_nodes_from",
+          "line": 1083
+        },
+        {
+          "expression": "NetworkXError",
+          "line": 1085
+        },
+        {
+          "expression": "itertools.combinations",
+          "line": 1089
+        },
+        {
+          "expression": "G.add_edges_from",
+          "line": 1090
+        },
+        {
+          "expression": "itertools.product",
+          "line": 1090
+        }
+      ],
+      "attribute_reads": [
+        "G.add_edges_from",
+        "G.add_nodes_from",
+        "itertools.accumulate",
+        "itertools.combinations",
+        "itertools.product"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "b93f71eb35aeb5595b3ee3dad5fe79e2f22a2ba7e65e8c93b4625d42d7ff7f2e"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::has_path": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::has_path",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "has_path",
+      "start": 22,
+      "end": 39,
+      "parameters": [
+        "G",
+        "source",
+        "target"
+      ],
+      "calls": [
+        {
+          "expression": "nx.shortest_path",
+          "line": 36
+        }
+      ],
+      "attribute_reads": [
+        "nx.NetworkXNoPath",
+        "nx.shortest_path"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "fa698fdae6dcc90180ee1a1fcb2013149b76dd415e677010473f4d3292554b51"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::shortest_path": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "shortest_path",
+      "start": 43,
+      "end": 178,
+      "parameters": [
+        "G",
+        "source",
+        "target",
+        "weight",
+        "method"
+      ],
+      "calls": [
+        {
+          "expression": "ValueError",
+          "line": 137
+        },
+        {
+          "expression": "nx.all_pairs_shortest_path",
+          "line": 143
+        },
+        {
+          "expression": "nx.all_pairs_dijkstra_path",
+          "line": 145
+        },
+        {
+          "expression": "nx.all_pairs_bellman_ford_path",
+          "line": 147
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 150
+        },
+        {
+          "expression": "G.reverse",
+          "line": 151
+        },
+        {
+          "expression": "nx.single_source_shortest_path",
+          "line": 153
+        },
+        {
+          "expression": "nx.single_source_dijkstra_path",
+          "line": 155
+        },
+        {
+          "expression": "nx.single_source_bellman_ford_path",
+          "line": 157
+        },
+        {
+          "expression": "list",
+          "line": 160
+        },
+        {
+          "expression": "reversed",
+          "line": 160
+        },
+        {
+          "expression": "nx.single_source_shortest_path",
+          "line": 165
+        },
+        {
+          "expression": "nx.single_source_dijkstra_path",
+          "line": 167
+        },
+        {
+          "expression": "nx.single_source_bellman_ford_path",
+          "line": 169
+        },
+        {
+          "expression": "nx.bidirectional_shortest_path",
+          "line": 173
+        },
+        {
+          "expression": "nx.bidirectional_dijkstra",
+          "line": 175
+        },
+        {
+          "expression": "nx.bellman_ford_path",
+          "line": 177
+        }
+      ],
+      "attribute_reads": [
+        "G.is_directed",
+        "G.reverse",
+        "nx.all_pairs_bellman_ford_path",
+        "nx.all_pairs_dijkstra_path",
+        "nx.all_pairs_shortest_path",
+        "nx.bellman_ford_path",
+        "nx.bidirectional_dijkstra",
+        "nx.bidirectional_shortest_path",
+        "nx.single_source_bellman_ford_path",
+        "nx.single_source_dijkstra_path",
+        "nx.single_source_shortest_path"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "b9c2616fd626504833767cf3154bfdf854ac71eab944927ec47a01778867206d"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::shortest_path_length": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "shortest_path_length",
+      "start": 182,
+      "end": 322,
+      "parameters": [
+        "G",
+        "source",
+        "target",
+        "weight",
+        "method"
+      ],
+      "calls": [
+        {
+          "expression": "ValueError",
+          "line": 278
+        },
+        {
+          "expression": "nx.all_pairs_shortest_path_length",
+          "line": 284
+        },
+        {
+          "expression": "nx.all_pairs_dijkstra_path_length",
+          "line": 286
+        },
+        {
+          "expression": "nx.all_pairs_bellman_ford_path_length",
+          "line": 288
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 291
+        },
+        {
+          "expression": "G.reverse",
+          "line": 292
+        },
+        {
+          "expression": "path_length",
+          "line": 295
+        },
+        {
+          "expression": "path_length",
+          "line": 298
+        },
+        {
+          "expression": "path_length",
+          "line": 301
+        },
+        {
+          "expression": "nx.single_source_shortest_path_length",
+          "line": 306
+        },
+        {
+          "expression": "path_length",
+          "line": 309
+        },
+        {
+          "expression": "path_length",
+          "line": 312
+        },
+        {
+          "expression": "nx.bidirectional_shortest_path",
+          "line": 316
+        },
+        {
+          "expression": "len",
+          "line": 317
+        },
+        {
+          "expression": "nx.dijkstra_path_length",
+          "line": 319
+        },
+        {
+          "expression": "nx.bellman_ford_path_length",
+          "line": 321
+        }
+      ],
+      "attribute_reads": [
+        "G.is_directed",
+        "G.reverse",
+        "nx.all_pairs_bellman_ford_path_length",
+        "nx.all_pairs_dijkstra_path_length",
+        "nx.all_pairs_shortest_path_length",
+        "nx.bellman_ford_path_length",
+        "nx.bidirectional_shortest_path",
+        "nx.dijkstra_path_length",
+        "nx.single_source_bellman_ford_path_length",
+        "nx.single_source_dijkstra_path_length",
+        "nx.single_source_shortest_path_length"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "29f53ecebafc58acd1466ef5100681350c45329974909e9e74bbdcced88708c3"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "average_shortest_path_length",
+      "start": 326,
+      "end": 438,
+      "parameters": [
+        "G",
+        "weight",
+        "method"
+      ],
+      "calls": [
+        {
+          "expression": "ValueError",
+          "line": 400
+        },
+        {
+          "expression": "len",
+          "line": 402
+        },
+        {
+          "expression": "nx.NetworkXPointlessConcept",
+          "line": 409
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 414
+        },
+        {
+          "expression": "nx.is_strongly_connected",
+          "line": 414
+        },
+        {
+          "expression": "nx.NetworkXError",
+          "line": 415
+        },
+        {
+          "expression": "G.is_directed",
+          "line": 417
+        },
+        {
+          "expression": "nx.is_connected",
+          "line": 417
+        },
+        {
+          "expression": "nx.NetworkXError",
+          "line": 418
+        },
+        {
+          "expression": "sum",
+          "line": 431
+        },
+        {
+          "expression": "path_length(u).values",
+          "line": 431
+        },
+        {
+          "expression": "path_length",
+          "line": 431
+        },
+        {
+          "expression": "nx.floyd_warshall",
+          "line": 434
+        },
+        {
+          "expression": "sum",
+          "line": 435
+        },
+        {
+          "expression": "sum",
+          "line": 435
+        },
+        {
+          "expression": "t.values",
+          "line": 435
+        },
+        {
+          "expression": "all_pairs.values",
+          "line": 435
+        },
+        {
+          "expression": "float",
+          "line": 437
+        },
+        {
+          "expression": "nx.floyd_warshall_numpy(G, weight=weight).sum",
+          "line": 437
+        },
+        {
+          "expression": "nx.floyd_warshall_numpy",
+          "line": 437
+        }
+      ],
+      "attribute_reads": [
+        "G.is_directed",
+        "all_pairs.values",
+        "nx.NetworkXError",
+        "nx.NetworkXPointlessConcept",
+        "nx.floyd_warshall",
+        "nx.floyd_warshall_numpy",
+        "nx.floyd_warshall_numpy(G, weight=weight).sum",
+        "nx.is_connected",
+        "nx.is_strongly_connected",
+        "path_length(u).values",
+        "t.values"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "41d867ba21552fe3537399a8eba8f496ce7ff3109dd34ed24665eba0984bbcb4"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length.<locals>.path_length": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length.<locals>.path_length",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "average_shortest_path_length.<locals>.path_length",
+      "start": 421,
+      "end": 427,
+      "parameters": [
+        "v"
+      ],
+      "calls": [
+        {
+          "expression": "nx.single_source_shortest_path_length",
+          "line": 423
+        },
+        {
+          "expression": "nx.single_source_dijkstra_path_length",
+          "line": 425
+        },
+        {
+          "expression": "nx.single_source_bellman_ford_path_length",
+          "line": 427
+        }
+      ],
+      "attribute_reads": [
+        "nx.single_source_bellman_ford_path_length",
+        "nx.single_source_dijkstra_path_length",
+        "nx.single_source_shortest_path_length"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "7a8232da4eb5ee522de89113c5017d177b5b3aea82e3998dcd30dc7ac71daac6"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::all_shortest_paths": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::all_shortest_paths",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "all_shortest_paths",
+      "start": 442,
+      "end": 516,
+      "parameters": [
+        "G",
+        "source",
+        "target",
+        "weight",
+        "method"
+      ],
+      "calls": [
+        {
+          "expression": "nx.predecessor",
+          "line": 508
+        },
+        {
+          "expression": "nx.dijkstra_predecessor_and_distance",
+          "line": 510
+        },
+        {
+          "expression": "nx.bellman_ford_predecessor_and_distance",
+          "line": 512
+        },
+        {
+          "expression": "ValueError",
+          "line": 514
+        },
+        {
+          "expression": "_build_paths_from_predecessors",
+          "line": 516
+        }
+      ],
+      "attribute_reads": [
+        "nx.bellman_ford_predecessor_and_distance",
+        "nx.dijkstra_predecessor_and_distance",
+        "nx.predecessor"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "d6b56f26182bf5ce4ebb36127278b4a028cf2e94d8ecdaba28124b99b40a26af"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "single_source_all_shortest_paths",
+      "start": 520,
+      "end": 589,
+      "parameters": [
+        "G",
+        "source",
+        "weight",
+        "method"
+      ],
+      "calls": [
+        {
+          "expression": "nx.predecessor",
+          "line": 581
+        },
+        {
+          "expression": "nx.dijkstra_predecessor_and_distance",
+          "line": 583
+        },
+        {
+          "expression": "nx.bellman_ford_predecessor_and_distance",
+          "line": 585
+        },
+        {
+          "expression": "ValueError",
+          "line": 587
+        },
+        {
+          "expression": "list",
+          "line": 589
+        },
+        {
+          "expression": "_build_paths_from_predecessors",
+          "line": 589
+        }
+      ],
+      "attribute_reads": [
+        "nx.bellman_ford_predecessor_and_distance",
+        "nx.dijkstra_predecessor_and_distance",
+        "nx.predecessor"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "b00d5fa3c76cf32f771f047c64cd57e6b83a66f703d5606239f7bbfe7cb9767f"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::all_pairs_all_shortest_paths": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::all_pairs_all_shortest_paths",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "all_pairs_all_shortest_paths",
+      "start": 593,
+      "end": 649,
+      "parameters": [
+        "G",
+        "weight",
+        "method"
+      ],
+      "calls": [
+        {
+          "expression": "dict",
+          "line": 648
+        },
+        {
+          "expression": "single_source_all_shortest_paths",
+          "line": 648
+        }
+      ],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "09ac07ab10e68f47105de7fec1e153fe9b604cbc7ffed31f8d170cbacbf39b36"
+    },
+    "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors": {
+      "id": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "file": "networkx/algorithms/shortest_paths/generic.py",
+      "symbol": "_build_paths_from_predecessors",
+      "start": 652,
+      "end": 716,
+      "parameters": [
+        "sources",
+        "target",
+        "pred"
+      ],
+      "calls": [
+        {
+          "expression": "nx.NetworkXNoPath",
+          "line": 693
+        },
+        {
+          "expression": "reversed",
+          "line": 701
+        },
+        {
+          "expression": "len",
+          "line": 702
+        },
+        {
+          "expression": "seen.add",
+          "line": 708
+        },
+        {
+          "expression": "len",
+          "line": 710
+        },
+        {
+          "expression": "stack.append",
+          "line": 711
+        },
+        {
+          "expression": "seen.discard",
+          "line": 715
+        }
+      ],
+      "attribute_reads": [
+        "nx.NetworkXNoPath",
+        "seen.add",
+        "seen.discard",
+        "stack.append"
+      ],
+      "attribute_writes": [],
+      "ast_sha256": "65c2b7956f1f08c6f74049dcc3ffab257eda7a202ab87319dc3e1f88940b7fdb"
+    }
+  },
+  "unresolved_calls": [
+    {
+      "caller": "networkx/generators/classic.py::_tree_edges",
+      "expression": "iter",
+      "line": 56,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::_tree_edges",
+      "expression": "range",
+      "line": 56,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::_tree_edges",
+      "expression": "next",
+      "line": 57,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::_tree_edges",
+      "expression": "parents.pop",
+      "line": 59,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::_tree_edges",
+      "expression": "range",
+      "line": 60,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::_tree_edges",
+      "expression": "next",
+      "line": 62,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::_tree_edges",
+      "expression": "parents.append",
+      "line": 63,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::full_rary_tree",
+      "expression": "empty_graph",
+      "line": 102,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::full_rary_tree",
+      "expression": "G.add_edges_from",
+      "line": 103,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::full_rary_tree",
+      "expression": "_tree_edges",
+      "line": 103,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "NetworkXError",
+      "line": 137,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "NetworkXError",
+      "line": 139,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "nx.Graph",
+      "line": 141,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "list",
+      "line": 143,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "itertools.combinations",
+      "line": 143,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "range",
+      "line": 143,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "G.add_nodes_from",
+      "line": 146,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "set",
+      "line": 148,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "range",
+      "line": 148,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "G.add_edges_from",
+      "line": 150,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "comb",
+      "line": 150,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::kneser_graph",
+      "expression": "set",
+      "line": 150,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::balanced_tree",
+      "expression": "full_rary_tree",
+      "line": 201,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "NetworkXError",
+      "line": 250,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "NetworkXError",
+      "line": 252,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "complete_graph",
+      "line": 255,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "G.is_directed",
+      "line": 256,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "NetworkXError",
+      "line": 257,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "G.add_nodes_from",
+      "line": 260,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "range",
+      "line": 260,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "G.add_edges_from",
+      "line": 262,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "pairwise",
+      "line": 262,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "range",
+      "line": 262,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "G.add_edges_from",
+      "line": 265,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "range",
+      "line": 266,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "range",
+      "line": 266,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "G.add_edge",
+      "line": 270,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::barbell_graph",
+      "expression": "G.add_edge",
+      "line": 272,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::binomial_tree",
+      "expression": "nx.empty_graph",
+      "line": 303,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::binomial_tree",
+      "expression": "range",
+      "line": 306,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::binomial_tree",
+      "expression": "G.edges",
+      "line": 308,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::binomial_tree",
+      "expression": "G.add_edges_from",
+      "line": 309,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::binomial_tree",
+      "expression": "G.add_edge",
+      "line": 310,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_graph",
+      "expression": "empty_graph",
+      "line": 353,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_graph",
+      "expression": "len",
+      "line": 354,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_graph",
+      "expression": "G.is_directed",
+      "line": 355,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_graph",
+      "expression": "itertools.permutations",
+      "line": 356,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_graph",
+      "expression": "itertools.combinations",
+      "line": 358,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_graph",
+      "expression": "G.add_edges_from",
+      "line": 359,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circular_ladder_graph",
+      "expression": "ladder_graph",
+      "line": 377,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circular_ladder_graph",
+      "expression": "G.add_edge",
+      "line": 378,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circular_ladder_graph",
+      "expression": "G.add_edge",
+      "line": 379,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circulant_graph",
+      "expression": "empty_graph",
+      "line": 450,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circulant_graph",
+      "expression": "G.add_edges_from",
+      "line": 451,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circulant_graph",
+      "expression": "range",
+      "line": 451,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circulant_graph",
+      "expression": "G.add_edges_from",
+      "line": 452,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::circulant_graph",
+      "expression": "range",
+      "line": 452,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::cycle_graph",
+      "expression": "empty_graph",
+      "line": 483,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::cycle_graph",
+      "expression": "G.add_edges_from",
+      "line": 484,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::cycle_graph",
+      "expression": "pairwise",
+      "line": 484,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "NetworkXError",
+      "line": 543,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "empty_graph",
+      "line": 545,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "G.is_directed",
+      "line": 546,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "NetworkXError",
+      "line": 547,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "G.is_multigraph",
+      "line": 548,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "NetworkXError",
+      "line": 549,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "G.add_edge",
+      "line": 551,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "range",
+      "line": 553,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "G.edges",
+      "line": 555,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "new_edges.append",
+      "line": 556,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "new_edges.append",
+      "line": 557,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::dorogovtsev_goltsev_mendes_graph",
+      "expression": "G.add_edges_from",
+      "line": 560,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::empty_graph",
+      "expression": "default",
+      "line": 648,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::empty_graph",
+      "expression": "isinstance",
+      "line": 649,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::empty_graph",
+      "expression": "create_using",
+      "line": 650,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::empty_graph",
+      "expression": "hasattr",
+      "line": 651,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::empty_graph",
+      "expression": "TypeError",
+      "line": 652,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::empty_graph",
+      "expression": "create_using.clear",
+      "line": 655,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::empty_graph",
+      "expression": "G.add_nodes_from",
+      "line": 659,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "empty_graph",
+      "line": 677,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "G.is_directed",
+      "line": 678,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "NetworkXError",
+      "line": 679,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "G.add_edges_from",
+      "line": 680,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "pairwise",
+      "line": 680,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "range",
+      "line": 680,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "G.add_edges_from",
+      "line": 681,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "pairwise",
+      "line": 681,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "range",
+      "line": 681,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "G.add_edges_from",
+      "line": 682,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::ladder_graph",
+      "expression": "range",
+      "line": 682,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "len",
+      "line": 725,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "NetworkXError",
+      "line": 727,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "isinstance",
+      "line": 730,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "isinstance",
+      "line": 730,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "list",
+      "line": 731,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "range",
+      "line": 731,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "len",
+      "line": 732,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "complete_graph",
+      "line": 735,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "G.is_directed",
+      "line": 736,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "NetworkXError",
+      "line": 737,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "G.add_nodes_from",
+      "line": 740,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "G.add_edges_from",
+      "line": 742,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "pairwise",
+      "line": 742,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "len",
+      "line": 744,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "NetworkXError",
+      "line": 745,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::lollipop_graph",
+      "expression": "G.add_edge",
+      "line": 749,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::null_graph",
+      "expression": "empty_graph",
+      "line": 760,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::path_graph",
+      "expression": "empty_graph",
+      "line": 785,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::path_graph",
+      "expression": "G.add_edges_from",
+      "line": 786,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::path_graph",
+      "expression": "pairwise",
+      "line": 786,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::star_graph",
+      "expression": "isinstance",
+      "line": 844,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::star_graph",
+      "expression": "nodes.append",
+      "line": 845,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::star_graph",
+      "expression": "int",
+      "line": 845,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::star_graph",
+      "expression": "empty_graph",
+      "line": 846,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::star_graph",
+      "expression": "len",
+      "line": 848,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::star_graph",
+      "expression": "G.add_edges_from",
+      "line": 850,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "len",
+      "line": 897,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "NetworkXError",
+      "line": 899,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "isinstance",
+      "line": 902,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "isinstance",
+      "line": 902,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "list",
+      "line": 903,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "range",
+      "line": 903,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "cycle_graph",
+      "line": 906,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "G.is_directed",
+      "line": 907,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "NetworkXError",
+      "line": 908,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "nx.add_path",
+      "line": 911,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::tadpole_graph",
+      "expression": "list",
+      "line": 911,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::trivial_graph",
+      "expression": "empty_graph",
+      "line": 925,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::turan_graph",
+      "expression": "NetworkXError",
+      "line": 960,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::turan_graph",
+      "expression": "complete_multipartite_graph",
+      "line": 963,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "empty_graph",
+      "line": 991,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "G.is_directed",
+      "line": 992,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "NetworkXError",
+      "line": 993,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "len",
+      "line": 995,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "G.add_edges_from",
+      "line": 997,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "len",
+      "line": 998,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "G.add_edges_from",
+      "line": 999,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::wheel_graph",
+      "expression": "pairwise",
+      "line": 999,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "Graph",
+      "line": 1064,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "len",
+      "line": 1066,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "pairwise",
+      "line": 1071,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "itertools.accumulate",
+      "line": 1071,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "range",
+      "line": 1072,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "any",
+      "line": 1076,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "NetworkXError",
+      "line": 1077,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "enumerate",
+      "line": 1082,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "G.add_nodes_from",
+      "line": 1083,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "NetworkXError",
+      "line": 1085,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "itertools.combinations",
+      "line": 1089,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "G.add_edges_from",
+      "line": 1090,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/generators/classic.py::complete_multipartite_graph",
+      "expression": "itertools.product",
+      "line": 1090,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::has_path",
+      "expression": "nx.shortest_path",
+      "line": 36,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "ValueError",
+      "line": 137,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.all_pairs_shortest_path",
+      "line": 143,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.all_pairs_dijkstra_path",
+      "line": 145,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.all_pairs_bellman_ford_path",
+      "line": 147,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "G.is_directed",
+      "line": 150,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "G.reverse",
+      "line": 151,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.single_source_shortest_path",
+      "line": 153,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.single_source_dijkstra_path",
+      "line": 155,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.single_source_bellman_ford_path",
+      "line": 157,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "list",
+      "line": 160,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "reversed",
+      "line": 160,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.single_source_shortest_path",
+      "line": 165,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.single_source_dijkstra_path",
+      "line": 167,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.single_source_bellman_ford_path",
+      "line": 169,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.bidirectional_shortest_path",
+      "line": 173,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.bidirectional_dijkstra",
+      "line": 175,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path",
+      "expression": "nx.bellman_ford_path",
+      "line": 177,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "ValueError",
+      "line": 278,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "nx.all_pairs_shortest_path_length",
+      "line": 284,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "nx.all_pairs_dijkstra_path_length",
+      "line": 286,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "nx.all_pairs_bellman_ford_path_length",
+      "line": 288,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "G.is_directed",
+      "line": 291,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "G.reverse",
+      "line": 292,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "path_length",
+      "line": 295,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "path_length",
+      "line": 298,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "path_length",
+      "line": 301,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "nx.single_source_shortest_path_length",
+      "line": 306,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "path_length",
+      "line": 309,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "path_length",
+      "line": 312,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "nx.bidirectional_shortest_path",
+      "line": 316,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "len",
+      "line": 317,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "nx.dijkstra_path_length",
+      "line": 319,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::shortest_path_length",
+      "expression": "nx.bellman_ford_path_length",
+      "line": 321,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "ValueError",
+      "line": 400,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "len",
+      "line": 402,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.NetworkXPointlessConcept",
+      "line": 409,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "G.is_directed",
+      "line": 414,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.is_strongly_connected",
+      "line": 414,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.NetworkXError",
+      "line": 415,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "G.is_directed",
+      "line": 417,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.is_connected",
+      "line": 417,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.NetworkXError",
+      "line": 418,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "sum",
+      "line": 431,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "path_length(u).values",
+      "line": 431,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "path_length",
+      "line": 431,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.floyd_warshall",
+      "line": 434,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "sum",
+      "line": 435,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "sum",
+      "line": 435,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "t.values",
+      "line": 435,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "all_pairs.values",
+      "line": 435,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "float",
+      "line": 437,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.floyd_warshall_numpy(G, weight=weight).sum",
+      "line": 437,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length",
+      "expression": "nx.floyd_warshall_numpy",
+      "line": 437,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length.<locals>.path_length",
+      "expression": "nx.single_source_shortest_path_length",
+      "line": 423,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length.<locals>.path_length",
+      "expression": "nx.single_source_dijkstra_path_length",
+      "line": 425,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::average_shortest_path_length.<locals>.path_length",
+      "expression": "nx.single_source_bellman_ford_path_length",
+      "line": 427,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::all_shortest_paths",
+      "expression": "nx.predecessor",
+      "line": 508,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::all_shortest_paths",
+      "expression": "nx.dijkstra_predecessor_and_distance",
+      "line": 510,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::all_shortest_paths",
+      "expression": "nx.bellman_ford_predecessor_and_distance",
+      "line": 512,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::all_shortest_paths",
+      "expression": "ValueError",
+      "line": 514,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::all_shortest_paths",
+      "expression": "_build_paths_from_predecessors",
+      "line": 516,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths",
+      "expression": "nx.predecessor",
+      "line": 581,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths",
+      "expression": "nx.dijkstra_predecessor_and_distance",
+      "line": 583,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths",
+      "expression": "nx.bellman_ford_predecessor_and_distance",
+      "line": 585,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths",
+      "expression": "ValueError",
+      "line": 587,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths",
+      "expression": "list",
+      "line": 589,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::single_source_all_shortest_paths",
+      "expression": "_build_paths_from_predecessors",
+      "line": 589,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::all_pairs_all_shortest_paths",
+      "expression": "dict",
+      "line": 648,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::all_pairs_all_shortest_paths",
+      "expression": "single_source_all_shortest_paths",
+      "line": 648,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "expression": "nx.NetworkXNoPath",
+      "line": 693,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "expression": "reversed",
+      "line": 701,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "expression": "len",
+      "line": 702,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "expression": "seen.add",
+      "line": 708,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "expression": "len",
+      "line": 710,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "expression": "stack.append",
+      "line": 711,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    },
+    {
+      "caller": "networkx/algorithms/shortest_paths/generic.py::_build_paths_from_predecessors",
+      "expression": "seen.discard",
+      "line": 715,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    }
+  ],
+  "parse_errors": [],
+  "source_digest": "3fc6d6e2e35717fa1cd29a008e39b648782734a6dc6b5301fe8f2f57517ce0ce",
+  "scope": "AST symbols/call expressions; dynamic dispatch, aliasing and semantic data flow are unresolved."
+}

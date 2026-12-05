@@ -1,0 +1,12 @@
+{
+  "case": "producer_only",
+  "expected_handoff": false,
+  "declaration_only": true,
+  "aggregate_execution": false,
+  "invocation_scoped": false,
+  "reason": null,
+  "functional_correct": null,
+  "actual": null,
+  "expected_functional": null,
+  "evidence_events": 3
+}

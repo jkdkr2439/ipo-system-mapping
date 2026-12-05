@@ -1,0 +1,12 @@
+{
+  "case": "semantic_ignore",
+  "expected_handoff": true,
+  "declaration_only": true,
+  "aggregate_execution": true,
+  "invocation_scoped": true,
+  "reason": null,
+  "functional_correct": false,
+  "actual": 0,
+  "expected_functional": false,
+  "evidence_events": 5
+}

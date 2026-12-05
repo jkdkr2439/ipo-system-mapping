@@ -1,0 +1,87 @@
+{
+  "schema": "ism-static/1",
+  "commit": null,
+  "files": {
+    "src/workflow.py": "7261d007318b374a4b498ac6ba6a2d7894142de8f7a3dce6d354ae37c6aefda6",
+    "src/dependency.py": "e3cb764a860832522e58eeaffb61087965a63f59f717a3f101c31f98237f4800"
+  },
+  "symbols": {
+    "src/workflow.py::produce": {
+      "id": "src/workflow.py::produce",
+      "file": "src/workflow.py",
+      "symbol": "produce",
+      "start": 2,
+      "end": 3,
+      "parameters": [
+        "value"
+      ],
+      "calls": [],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "0dd7ca403e51fa2c30183b092b9191fc41bc7a10745e0f63ad444ccc24e99b81"
+    },
+    "src/workflow.py::consume": {
+      "id": "src/workflow.py::consume",
+      "file": "src/workflow.py",
+      "symbol": "consume",
+      "start": 6,
+      "end": 9,
+      "parameters": [
+        "value",
+        "ignore",
+        "fail"
+      ],
+      "calls": [
+        {
+          "expression": "ValueError",
+          "line": 7
+        }
+      ],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "dcc3e540dc119cbd214e64d2651afcc7f37ffead669d88eeef3ecebf93069026"
+    },
+    "src/workflow.py::unrelated": {
+      "id": "src/workflow.py::unrelated",
+      "file": "src/workflow.py",
+      "symbol": "unrelated",
+      "start": 12,
+      "end": 13,
+      "parameters": [
+        "value"
+      ],
+      "calls": [],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "62d5fdbc60b84c09bc40263f531f11770df5cf6ee1bade520d9df0da80215cc2"
+    },
+    "src/workflow.py::retain": {
+      "id": "src/workflow.py::retain",
+      "file": "src/workflow.py",
+      "symbol": "retain",
+      "start": 16,
+      "end": 17,
+      "parameters": [
+        "value"
+      ],
+      "calls": [],
+      "attribute_reads": [],
+      "attribute_writes": [],
+      "ast_sha256": "fec4ccba469b80cf84a452671f45c863aab5b1cbfb7ea22868b0c008438fa9a5"
+    }
+  },
+  "unresolved_calls": [
+    {
+      "caller": "src/workflow.py::consume",
+      "expression": "ValueError",
+      "line": 7,
+      "status": "SYNTACTIC_CALL_NOT_RESOLVED"
+    }
+  ],
+  "parse_errors": [],
+  "source_digest": "8c10ba6e73e44c2cbfbc72dacc525bba9986989205c693aaefd351e7f5dd24fd",
+  "scope": "AST symbols only in mapped_ast_files; all files are content-bound execution-envelope Python source. Imports and dynamic data flow are not resolved.",
+  "mapped_ast_files": [
+    "src/workflow.py"
+  ]
+}

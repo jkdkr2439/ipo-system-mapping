@@ -1,0 +1,67 @@
+[
+  {
+    "invocation": "c95b61e370624850915f0d846c068255:0",
+    "process": "P0001",
+    "inputs": [],
+    "output": {
+      "identity": "2bd27779632fc873806146166cc2fb013a1dc6e02216f630c1bfd6ca8f149227",
+      "session": "c95b61e370624850915f0d846c068255",
+      "invocation": "c95b61e370624850915f0d846c068255:0",
+      "process": "P0001",
+      "data": "D0001",
+      "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+      "projection": "canonical-json"
+    },
+    "status": "COMPLETED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "produce",
+        "start": 2,
+        "end": 3,
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "invocation": "c95b61e370624850915f0d846c068255:1",
+    "process": "P0002",
+    "inputs": [
+      {
+        "argument": "value",
+        "artifact": "2bd27779632fc873806146166cc2fb013a1dc6e02216f630c1bfd6ca8f149227",
+        "producer_invocation": "c95b61e370624850915f0d846c068255:0",
+        "data": "D0001",
+        "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+        "edges": [
+          "E0001"
+        ]
+      }
+    ],
+    "output": {
+      "identity": "120ca8477e318cbf7eea8c214834a1fc13c97fcf0aaf25baa0e9ec71a6c88a49",
+      "session": "c95b61e370624850915f0d846c068255",
+      "invocation": "c95b61e370624850915f0d846c068255:1",
+      "process": "P0002",
+      "data": "D0002",
+      "payload_hash": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+      "projection": "canonical-json"
+    },
+    "status": "COMPLETED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "consume",
+        "start": 6,
+        "end": 9,
+        "lines": [
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  }
+]

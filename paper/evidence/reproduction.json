@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "checks": {
+    "unit_exit_zero": true,
+    "admission_exit_zero": true,
+    "conditions_exit_zero": true,
+    "admission_same_outcomes": true,
+    "admission_same_implementation": true,
+    "admission_immutable": true,
+    "conditions_same_outcomes": true,
+    "conditions_same_implementation": true,
+    "conditions_immutable": true
+  },
+  "replayed_source_files": {
+    "ism/audit.py": "26136e20d2317defaf2bf5fca646a475267f9e013d8fcd0d7435d12e21eb05e1",
+    "ism/conditions.py": "cdb2fd4e97ed030c606fc299079e8266a1366f3da56b1b440eca5869ee5e5d5f",
+    "ism/envelope.py": "30da004e7aa69960963d163a6d694e4aa3f26c10857c0813f77396169b81e822",
+    "ism/invocation.py": "93360dd7de2d7afff1e772437e271116c199c9c6d63c10a48ff84c6d2f136b30",
+    "ism/model.py": "4330a67a289e7959c16c65f97f52b5757cfa57a6c410d9d4d1aac1d960f0e50e",
+    "ism/readiness.py": "788e71b0b427cdbf324f41f5f4fadb5254aaeebbd7fdd0ac5f320c7edb38b9c6",
+    "ism/runtime.py": "3e415ccc5a1e00aeb0095944c4526f530d93676bda66197a6bbaeb7ad619da0e",
+    "ism/static.py": "c0176d48739981eda08f35b50bfde52ad1317499bdcccbea6a2cd0b7cbe9a5d5",
+    "ism/view.py": "788dd635923749a4d18c9ee4dfe99e6f2011df83f40838def3fcf629a3798ddf",
+    "ism/__init__.py": "a4347e27fc094a9d085755b88ab37daf10d907752b6402895b37d78f105df114",
+    "benchmarks/campaign.py": "34423f7a9121a5f4eaec06ec034e0a7d3dbee552d799847aa9fb93d8a6302861",
+    "benchmarks/improvements.py": "5c79190a445117a50c13dbc88d7a3620ab9a8f8814ffd7b67de3ecd39f241d25",
+    "benchmarks/oracles.py": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+    "benchmarks/profiles.py": "6455bab85d07c9b23677403eb344e2688ff20eb0477ba4bfd2f84d5a1574a00f",
+    "benchmarks/__init__.py": "4de2aff9b5f3dc3ad4f821048c20f3b1dd2ffcd33c7971f5957d9bae26eb92af",
+    "benchmarks/subjects/workflow.py": "7261d007318b374a4b498ac6ba6a2d7894142de8f7a3dce6d354ae37c6aefda6",
+    "tests/test_conditions.py": "dcfb103280442ab117db8b5a66fd7984400740d5106f8ee4e01224852b7abdec",
+    "tests/test_invocation.py": "0622477bb881614c0eb38e9cbe8ddacb1d3dd17e466fa37695e1e92b4c09780b"
+  },
+  "runs": {
+    "admission": "PASS",
+    "conditions": "PASS"
+  },
+  "interpretation": "Both campaigns reproduced the same case decisions and outputs in the allowlisted artifact.",
+  "scope": "Same-machine child-process reproduction with pinned installed dependencies; not independent replication."
+}

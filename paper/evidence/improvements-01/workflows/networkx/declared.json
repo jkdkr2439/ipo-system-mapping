@@ -1,0 +1,98 @@
+{
+  "schema": "ism/1",
+  "project": "networkx",
+  "source_digest": "f62f820b94194f7b010174a70a1a2693da19cae7cac698854795c762794b49a3",
+  "processes": [
+    {
+      "id": "P0001",
+      "name": "Construct path graph",
+      "operation": "Construct path graph",
+      "goal": "Check the declared producer-to-consumer argument handoff",
+      "frame": "NetworkX 3.6.1 / undirected unweighted integer path graph",
+      "authorship": "Reviewed experiment profile supplied by the authors; semantics not inferred",
+      "invariants": [
+        "Source revision and data projection remain fixed",
+        "Observed delivery does not imply semantic use"
+      ],
+      "level": 1,
+      "parent": null,
+      "inputs": [],
+      "outputs": [
+        "D0001"
+      ],
+      "sources": [
+        {
+          "file": "networkx/generators/classic.py",
+          "symbol": "path_graph",
+          "start": 766,
+          "end": 787,
+          "sha256": "5b37b2f8f97a466f842d8ca0da521bd25159031cb046be62431bfbce8dddf419",
+          "ast_sha256": "55ee74b7a28b1b3ea938550c4261f9cf8c6d0e9a209d36247c1a7525b4324fb7",
+          "commit": null
+        }
+      ]
+    },
+    {
+      "id": "P0002",
+      "name": "Find path between endpoints",
+      "operation": "Find path between endpoints",
+      "goal": "Check the declared producer-to-consumer argument handoff",
+      "frame": "NetworkX 3.6.1 / undirected unweighted integer path graph",
+      "authorship": "Reviewed experiment profile supplied by the authors; semantics not inferred",
+      "invariants": [
+        "Source revision and data projection remain fixed",
+        "Observed delivery does not imply semantic use"
+      ],
+      "level": 1,
+      "parent": null,
+      "inputs": [
+        "D0001"
+      ],
+      "outputs": [
+        "D0002"
+      ],
+      "sources": [
+        {
+          "file": "networkx/algorithms/shortest_paths/generic.py",
+          "symbol": "shortest_path",
+          "start": 43,
+          "end": 178,
+          "sha256": "fbbc08aaa0d6792732f1bad816476debc9eec644a05d5b35897730196a016405",
+          "ast_sha256": "b9c2616fd626504833767cf3154bfdf854ac71eab944927ec47a01778867206d",
+          "commit": null
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "id": "D0001",
+      "meaning": "Nodes and edges of constructed path graph",
+      "origin": "networkx producer invocation",
+      "version": "1",
+      "frame": "NetworkX 3.6.1 / undirected unweighted integer path graph",
+      "type": "Graph",
+      "projection": "sorted nodes and edges; attributes excluded"
+    },
+    {
+      "id": "D0002",
+      "meaning": "Consumer return value",
+      "origin": "networkx consumer invocation",
+      "version": "1",
+      "frame": "NetworkX 3.6.1 / undirected unweighted integer path graph",
+      "type": "JSON"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E0001",
+      "source": "P0001",
+      "target": "P0002",
+      "kind": "data",
+      "data": "D0001",
+      "condition": "Producer return value bound to the declared consumer argument in this scenario",
+      "claim": "DECLARED"
+    }
+  ],
+  "history": []
+}

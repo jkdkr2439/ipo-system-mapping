@@ -1,0 +1,61 @@
+{
+  "delivery": {
+    "schema": "ism-invocation-audit/2",
+    "map": "83af85a067268359232e8e837eb592fbf2169a70704bc94ef5320bdd7b98e3c7",
+    "source_digest": "f62f820b94194f7b010174a70a1a2693da19cae7cac698854795c762794b49a3",
+    "edges": {
+      "E0001": {
+        "status": "INVOCATION_WITNESSED",
+        "witnesses": [
+          {
+            "producer": "04156d3719b34316a26e1f9b95ea8320:0",
+            "consumer": "04156d3719b34316a26e1f9b95ea8320:1",
+            "artifact": "b9ac6532c08dc6d923a8a29b6a7303927b765f15a8ee9f332ff0b50fefa01afe",
+            "argument": "G"
+          }
+        ]
+      }
+    },
+    "required_edges": [
+      "E0001"
+    ],
+    "missing_required_edges": [],
+    "unfinished_calls": [],
+    "refusals": [],
+    "status": "SATISFIED",
+    "limits": [
+      "Trusted adapter and projections; no authenticated evidence.",
+      "Argument delivery is not semantic dependence.",
+      "Current-thread sequential calls only; observed regions are not branch coverage."
+    ]
+  },
+  "functional": "CHECKED_ON_CASE",
+  "condition_results": [
+    {
+      "process": "P0001",
+      "invocation": "04156d3719b34316a26e1f9b95ea8320:0",
+      "artifact": "b9ac6532c08dc6d923a8a29b6a7303927b765f15a8ee9f332ff0b50fefa01afe",
+      "conditions": [],
+      "status": "NOT_REQUESTED"
+    },
+    {
+      "process": "P0002",
+      "invocation": "04156d3719b34316a26e1f9b95ea8320:1",
+      "artifact": "31d863facd52ab84ea3cd381510456b77750dee3b6c794bfa77dd45c48abbdcf",
+      "conditions": [
+        {
+          "id": "expected-output",
+          "frame": "NetworkX 3.6.1 / undirected unweighted integer path graph",
+          "symbol": "equals_expected",
+          "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+          "expected_sha256": "434026bd98ff2d8a2fb346c89ae9de006d1e2a6862832b6b3cd86e51de36d5c5",
+          "status": "PASSED"
+        }
+      ],
+      "status": "CHECKED_ON_CASE"
+    }
+  ],
+  "quarantined": [],
+  "status": "SATISFIED",
+  "scope": "Only the supplied source-bound conditions on observed cases; delivery and functional predicates are distinct."
+}

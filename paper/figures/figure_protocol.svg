@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="486" height="222" preserveAspectRatio="xMinYMin meet" viewBox="0 0 486 222" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="486" height="222"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-222)" style="clip-path: url(#clip)">
+		<g transform="">
+			<g transform=" matrix(0.983539,0,0,0.983539,4,4)">
+				<text x="0" y="211" style="font-family: Sans-Bold; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,422) scale(1,-1)">(a) Invocation-scoped delivery</text>
+				<text x="156.642822265625" y="192" style="font-family: Sans; font-size: 8.5px;fill: rgb(38%,46%,50%); stroke:none;" transform="translate(0,384) scale(1,-1)">Reviewed map + unchanged source envelope</text>
+				<path d="M 44,184 L 442,184 Z" style="stroke: rgb(38%,46%,50%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 2;"/>
+				<path d="M 48,184 L 48,173 Z" style="stroke: rgb(38%,46%,50%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 2;"/>
+				<path d="M 290,184 L 290,173 Z" style="stroke: rgb(38%,46%,50%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 2;"/>
+				<rect x="0" y="133" width="96" height="40" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="24.5074462890625" y="156.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,312) scale(1,-1)">Producer i</text>
+				<text x="22.431640625" y="141" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,282) scale(1,-1)">completed call</text>
+				<polygon points="122 133, 207 133, 216 173, 131 173" style="stroke: rgb(9%,20%,28%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+				<text x="148.4112548828125" y="156" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,312) scale(1,-1)">Artifact a</text>
+				<text x="142.205078125" y="143" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,286) scale(1,-1)">identity + value</text>
+				<rect x="242" y="133" width="96" height="40" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="263.870361328125" y="156.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,312) scale(1,-1)">Consumer j</text>
+				<text x="260.8671875" y="141" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,282) scale(1,-1)">bound argument</text>
+				<rect x="371" y="133" width="115" height="40" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="393.9117431640625" y="156.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,312) scale(1,-1)">Delivery record</text>
+				<text x="417.830078125" y="141" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,282) scale(1,-1)">i / a / j</text>
+				<path d="M 96,153 L 126,153 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="126 153, 122 150.6, 122 155.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<path d="M 212,153 L 242,153 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="242 153, 238 150.6, 238 155.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<path d="M 338,153 L 371,153 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="371 153, 367 150.6, 367 155.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="100.203857421875" y="177" style="font-family: Sans; font-size: 7.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,354) scale(1,-1)">return</text>
+				<text x="218.91015625" y="177" style="font-family: Sans; font-size: 7.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,354) scale(1,-1)">bind</text>
+				<text x="338.783935546875" y="177" style="font-family: Sans; font-size: 7.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,354) scale(1,-1)">complete</text>
+				<text x="0" y="105" style="font-family: Sans-Bold; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,210) scale(1,-1)">(b) Optional functional gate</text>
+				<path d="M 290,133 L 290,88 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="290 88, 287.6 92, 292.4 92" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="299" y="116" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,232) scale(1,-1)">output</text>
+				<polygon points="290 88, 328 66, 290 44, 252 66" style="stroke: rgb(9%,20%,28%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="270.173583984375" y="68" style="font-family: Sans-Bold; font-size: 8.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,136) scale(1,-1)">Condition</text>
+				<text x="278.212890625" y="57" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,114) scale(1,-1)">holds?</text>
+				<rect x="110" y="46" width="105" height="40" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+				<text x="137.4256591796875" y="69.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,138) scale(1,-1)">Quarantine</text>
+				<text x="126.921875" y="54" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,108) scale(1,-1)">onward use blocked</text>
+				<rect x="371" y="46" width="115" height="40" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="410.5413818359375" y="69.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,138) scale(1,-1)">Release</text>
+				<text x="391.14453125" y="54" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,108) scale(1,-1)">checked on this case</text>
+				<path d="M 252,66 L 215,66 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="215 66, 219 63.6, 219 68.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="227.88671875" y="74" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,148) scale(1,-1)">fail</text>
+				<path d="M 328,66 L 371,66 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="371 66, 367 63.6, 367 68.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="340.55078125" y="74" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,148) scale(1,-1)">pass</text>
+				<text x="195.49560546875" y="27" style="font-family: Sans; font-size: 8.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,54) scale(1,-1)">Source-bound predicate + expected value + frame</text>
+				<text x="128.933349609375" y="6" style="font-family: Sans; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,12) scale(1,-1)">Delivery is retained independently of the functional result.</text>
+			</g>
+		</g>
+	</g>
+</svg>

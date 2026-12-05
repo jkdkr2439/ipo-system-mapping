@@ -1,0 +1,12 @@
+{
+  "case": "unobserved_consumer",
+  "expected_handoff": false,
+  "declaration_only": true,
+  "aggregate_execution": false,
+  "invocation_scoped": false,
+  "reason": "UNOBSERVED_REGION",
+  "functional_correct": null,
+  "actual": null,
+  "expected_functional": null,
+  "evidence_events": 5
+}

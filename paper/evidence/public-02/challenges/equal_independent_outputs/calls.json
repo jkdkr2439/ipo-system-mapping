@@ -1,0 +1,93 @@
+[
+  {
+    "invocation": "ff89ece118dd4b498ff2633bc4c87005:0",
+    "process": "P0001",
+    "inputs": [],
+    "output": {
+      "identity": "698439564b276b5ac40798e4463dc0a84ca1788647360352dfc6a1ab682fcc43",
+      "session": "ff89ece118dd4b498ff2633bc4c87005",
+      "invocation": "ff89ece118dd4b498ff2633bc4c87005:0",
+      "process": "P0001",
+      "data": "D0001",
+      "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+      "projection": "canonical-json"
+    },
+    "status": "COMPLETED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "produce",
+        "start": 2,
+        "end": 3,
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "invocation": "ff89ece118dd4b498ff2633bc4c87005:1",
+    "process": "P0001",
+    "inputs": [],
+    "output": {
+      "identity": "9835c48bb888fb6c926bfdc0c1af4969b9050c3891685580da6e3a38f25ffbfa",
+      "session": "ff89ece118dd4b498ff2633bc4c87005",
+      "invocation": "ff89ece118dd4b498ff2633bc4c87005:1",
+      "process": "P0001",
+      "data": "D0001",
+      "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+      "projection": "canonical-json"
+    },
+    "status": "COMPLETED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "produce",
+        "start": 2,
+        "end": 3,
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "invocation": "ff89ece118dd4b498ff2633bc4c87005:2",
+    "process": "P0002",
+    "inputs": [
+      {
+        "argument": "value",
+        "artifact": "9835c48bb888fb6c926bfdc0c1af4969b9050c3891685580da6e3a38f25ffbfa",
+        "producer_invocation": "ff89ece118dd4b498ff2633bc4c87005:1",
+        "data": "D0001",
+        "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+        "edges": [
+          "E0001"
+        ]
+      }
+    ],
+    "output": {
+      "identity": "e246f3b8a229aa3b79bccbe9c3a149e397652cbfed237bb139ae0d3c32c966af",
+      "session": "ff89ece118dd4b498ff2633bc4c87005",
+      "invocation": "ff89ece118dd4b498ff2633bc4c87005:2",
+      "process": "P0002",
+      "data": "D0002",
+      "payload_hash": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+      "projection": "canonical-json"
+    },
+    "status": "COMPLETED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "consume",
+        "start": 6,
+        "end": 9,
+        "lines": [
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="486" height="208" preserveAspectRatio="xMinYMin meet" viewBox="0 0 486 208" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="486" height="208"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-208)" style="clip-path: url(#clip)">
+		<g transform="">
+			<g transform=" matrix(0.983539,0,0,0.983539,4,4)">
+				<text x="21.661889648437494" y="196" style="font-family: Sans-Bold; font-size: 9.3px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,392) scale(1,-1)">(a) Reviewed architecture</text>
+				<text x="201.9287841796875" y="196" style="font-family: Sans-Bold; font-size: 9.3px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,392) scale(1,-1)">(b) Source binding</text>
+				<text x="356.5752685546875" y="196" style="font-family: Sans-Bold; font-size: 9.3px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,392) scale(1,-1)">(c) Observed execution</text>
+				<rect x="57" y="158" width="42" height="20" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="74.831787109375" y="165.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,330) scale(1,-1)">P</text>
+				<path d="M 78,158 L 78,149 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<path d="M 32,149 L 124,149 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<path d="M 32,149 L 32,138 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<path d="M 124,149 L 124,138 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<rect x="11" y="118" width="42" height="20" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="26.1900634765625" y="125.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,250) scale(1,-1)">P1</text>
+				<rect x="103" y="118" width="42" height="20" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="118.1900634765625" y="125.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,250) scale(1,-1)">P2</text>
+				<path d="M 53,128 L 103,128 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="103 128, 99 125.6, 99 130.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="70.701416015625" y="135" style="font-family: Sans; font-size: 7.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,270) scale(1,-1)">data</text>
+				<text x="34.300537109375" y="100" style="font-family: Sans; font-size: 8.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,200) scale(1,-1)">Meaning / frame / ports</text>
+				<rect x="190" y="116" width="106" height="62" style="stroke: rgb(9%,20%,28%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="199" y="166" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,332) scale(1,-1)">module.py</text>
+				<path d="M 201,156 L 279,156 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<rect x="195" y="146" width="96" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+				<path d="M 201,148 L 257,148 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<rect x="195" y="138" width="96" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+				<path d="M 201,140 L 272,140 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<path d="M 201,132 L 249,132 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<path d="M 201,124 L 266,124 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="194.921875" y="100" style="font-family: Sans; font-size: 8.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,200) scale(1,-1)">Regions + source hashes</text>
+				<rect x="350" y="151" width="46" height="24" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="362.437744140625" y="160.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,320) scale(1,-1)">call i</text>
+				<rect x="423" y="151" width="46" height="24" rx="3" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<text x="435.437744140625" y="160.0" style="font-family: Sans-Bold; font-size: 9.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,320) scale(1,-1)">call j</text>
+				<path d="M 396,163 L 423,163 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="423 163, 419 160.6, 419 165.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="407.775390625" y="173" style="font-family: Sans; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,346) scale(1,-1)">a</text>
+				<path d="M 373,151 L 373,125 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<path d="M 446,151 L 446,125 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<rect x="351" y="116" width="117" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+				<text x="355.6412353515625" y="121" style="font-family: Sans; font-size: 7.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,242) scale(1,-1)">producer / argument / consumer</text>
+				<text x="364.1864013671875" y="100" style="font-family: Sans; font-size: 8.5px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,200) scale(1,-1)">Trace + artifact records</text>
+				<path d="M 78,91 L 78,70 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="78 70, 75.6 74, 80.4 74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<path d="M 243,91 L 243,70 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="243 70, 240.6 74, 245.4 74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<path d="M 408,91 L 408,70 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="408 70, 405.6 74, 410.4 74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<rect x="4" y="42" width="478" height="28" style="stroke: rgb(9%,20%,28%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+				<text x="128.68359375" y="52" style="font-family: Sans-Bold; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,104) scale(1,-1)">Delivery admission + optional output conditions</text>
+				<path d="M 78,42 L 78,25 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="78 25, 75.6 29, 80.4 29" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="40.48608398437499" y="12" style="font-family: Sans; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,24) scale(1,-1)">Delivery witnessed</text>
+				<path d="M 243,42 L 243,25 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="243 25, 240.6 29, 245.4 29" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="194.468994140625" y="12" style="font-family: Sans; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,24) scale(1,-1)">Output checked on case</text>
+				<path d="M 408,42 L 408,25 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<polygon points="408 25, 405.6 29, 410.4 29" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+				<text x="358.968017578125" y="12" style="font-family: Sans; font-size: 9px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,24) scale(1,-1)">Open / refused evidence</text>
+			</g>
+		</g>
+	</g>
+</svg>

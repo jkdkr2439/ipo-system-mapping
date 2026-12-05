@@ -1,0 +1,57 @@
+[
+  {
+    "invocation": "c0e8c2e6dce347908183be15c6373ceb:0",
+    "process": "P0001",
+    "inputs": [],
+    "output": {
+      "identity": "feac9fafded7837cfa68a801165cdbf204d6f94f420b2a8bde439c8f205a8eeb",
+      "session": "c0e8c2e6dce347908183be15c6373ceb",
+      "invocation": "c0e8c2e6dce347908183be15c6373ceb:0",
+      "process": "P0001",
+      "data": "D0001",
+      "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+      "projection": "canonical-json"
+    },
+    "status": "COMPLETED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "produce",
+        "start": 2,
+        "end": 3,
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "invocation": "c0e8c2e6dce347908183be15c6373ceb:1",
+    "process": "P0002",
+    "inputs": [
+      {
+        "argument": "value",
+        "artifact": "feac9fafded7837cfa68a801165cdbf204d6f94f420b2a8bde439c8f205a8eeb",
+        "producer_invocation": "c0e8c2e6dce347908183be15c6373ceb:0",
+        "data": "D0001",
+        "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+        "edges": [
+          "E0001"
+        ]
+      }
+    ],
+    "output": null,
+    "status": "REFUSED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "consume",
+        "start": 6,
+        "end": 9,
+        "lines": []
+      }
+    ],
+    "trace_truncated": false,
+    "reason": "UNOBSERVED_REGION"
+  }
+]

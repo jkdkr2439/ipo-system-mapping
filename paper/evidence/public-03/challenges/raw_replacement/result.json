@@ -1,0 +1,12 @@
+{
+  "case": "raw_replacement",
+  "expected_handoff": false,
+  "declaration_only": true,
+  "aggregate_execution": true,
+  "invocation_scoped": false,
+  "reason": "INPUT_PORTS",
+  "functional_correct": null,
+  "actual": null,
+  "expected_functional": null,
+  "evidence_events": 4
+}

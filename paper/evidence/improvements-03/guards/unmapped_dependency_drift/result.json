@@ -1,0 +1,18 @@
+{
+  "case": "unmapped_dependency_drift",
+  "expected_accept": false,
+  "accepted": false,
+  "reason": "STALE_SOURCE",
+  "quarantine_blocked": null,
+  "condition_results": [
+    {
+      "process": "P0001",
+      "invocation": "bd230baec6d64797a2e50a2a94859c60:0",
+      "artifact": "04b2da53dff44ccfa68bbdd1ce5b1eea4cb63ce943dff379bcf3256fe4d6bd56",
+      "conditions": [],
+      "status": "NOT_REQUESTED"
+    }
+  ],
+  "source_envelope_files": 2,
+  "mapped_ast_files": 1
+}

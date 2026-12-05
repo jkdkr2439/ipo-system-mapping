@@ -1,0 +1,28 @@
+[
+  {
+    "invocation": "079262b9c45e4b53b017992f05c3cb40:0",
+    "process": "P0001",
+    "inputs": [],
+    "output": {
+      "identity": "a1a991df7292f185967baba161f9e45f6b760e3b305394e97e6b725650019e69",
+      "session": "079262b9c45e4b53b017992f05c3cb40",
+      "invocation": "079262b9c45e4b53b017992f05c3cb40:0",
+      "process": "P0001",
+      "data": "D0001",
+      "payload_hash": "d428e15b36ff064e22b6f8db60bd7a59bcfc07a04ccd0f15d9a96dc060c72e3c",
+      "projection": "canonical-json"
+    },
+    "status": "COMPLETED",
+    "regions": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "produce",
+        "start": 2,
+        "end": 3,
+        "lines": [
+          3
+        ]
+      }
+    ]
+  }
+]

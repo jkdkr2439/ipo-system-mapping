@@ -1,0 +1,34 @@
+{
+  "case": "valid_output",
+  "expected_accept": true,
+  "accepted": true,
+  "reason": null,
+  "quarantine_blocked": null,
+  "condition_results": [
+    {
+      "process": "P0001",
+      "invocation": "69a35e6916cb42728f72c7ffa85a780d:0",
+      "artifact": "ea8e4eff8f035123bdeff6989bff0ded3308f2ac43004d003e301e81523975b1",
+      "conditions": [],
+      "status": "NOT_REQUESTED"
+    },
+    {
+      "process": "P0002",
+      "invocation": "69a35e6916cb42728f72c7ffa85a780d:1",
+      "artifact": "87f3fd0b6cd7c40532349d3deddccade992633f62d79a1d6dbad0e21a324f3a7",
+      "conditions": [
+        {
+          "id": "equals",
+          "frame": "integer-record/1",
+          "symbol": "equals_expected",
+          "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+          "expected_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "status": "PASSED"
+        }
+      ],
+      "status": "CHECKED_ON_CASE"
+    }
+  ],
+  "source_envelope_files": 2,
+  "mapped_ast_files": 1
+}

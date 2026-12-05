@@ -1,0 +1,23 @@
+[
+  {
+    "schema": "ism-runtime/1",
+    "map": "8e1d642bfcff310d36501e19abec1ac45aeccd6aac874e2638c320ce75a95900",
+    "source_digest": "d92bddfbd0fe541a4cdf1968c4a05eeb52732b816bcbcd92c79e54e29c178971",
+    "symbols": [
+      {
+        "file": "src/workflow.py",
+        "symbol": "consume",
+        "calls": 1,
+        "lines": [
+          7,
+          8,
+          9
+        ],
+        "exceptions": []
+      }
+    ],
+    "line_events": 3,
+    "truncated": false,
+    "scope": "Observed Python lines in this process; child processes, threads, unexecuted branches and semantics are not certified."
+  }
+]

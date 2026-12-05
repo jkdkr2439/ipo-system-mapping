@@ -1,0 +1,15 @@
+{
+  "subject": "packaging",
+  "case": 8,
+  "input": [
+    "1.0.post1",
+    ">=1",
+    true
+  ],
+  "expected": true,
+  "actual": true,
+  "functional_correct": true,
+  "handoff": "SATISFIED",
+  "guarded_status": "NOT_REQUESTED",
+  "events": 5
+}

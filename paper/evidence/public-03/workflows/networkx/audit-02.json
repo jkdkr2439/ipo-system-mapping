@@ -1,0 +1,30 @@
+{
+  "schema": "ism-invocation-audit/2",
+  "map": "122fa18f07545058cd3ea6f98d0128cb1835b6b8ba67217ff9a43be08c3ff29c",
+  "source_digest": "3fc6d6e2e35717fa1cd29a008e39b648782734a6dc6b5301fe8f2f57517ce0ce",
+  "edges": {
+    "E0001": {
+      "status": "INVOCATION_WITNESSED",
+      "witnesses": [
+        {
+          "producer": "2b15324883b5410892dcb0b41c631571:0",
+          "consumer": "2b15324883b5410892dcb0b41c631571:1",
+          "artifact": "6eabf30a8f662ec95c599dd32713e7a432cadc43f4dd72df30be9ad0917a6d7a",
+          "argument": "G"
+        }
+      ]
+    }
+  },
+  "required_edges": [
+    "E0001"
+  ],
+  "missing_required_edges": [],
+  "unfinished_calls": [],
+  "refusals": [],
+  "status": "SATISFIED",
+  "limits": [
+    "Trusted adapter and projections; no authenticated evidence.",
+    "Argument delivery is not semantic dependence.",
+    "Current-thread sequential calls only; observed regions are not branch coverage."
+  ]
+}

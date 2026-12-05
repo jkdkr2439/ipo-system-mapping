@@ -1,0 +1,12 @@
+{
+  "case": "argument_override",
+  "expected_handoff": false,
+  "declaration_only": true,
+  "aggregate_execution": true,
+  "invocation_scoped": false,
+  "reason": "ARGUMENT_OVERRIDE",
+  "functional_correct": null,
+  "actual": null,
+  "expected_functional": null,
+  "evidence_events": 4
+}

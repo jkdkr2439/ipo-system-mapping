@@ -1,0 +1,17 @@
+{
+  "schema": "ism-paper-protocol-extension/1",
+  "reason": "User requested implementation improvements before accepting remaining limitations.",
+  "baseline": "public-01 retained unchanged",
+  "planned_improvements": ["Source-bound output conditions", "Quarantine rejected output before downstream delivery", "Full distribution Python source envelope"],
+  "guard_cases": [
+    {"id":"valid_output", "accept":true},
+    {"id":"ignored_input", "accept":false},
+    {"id":"wrong_condition_frame", "accept":false},
+    {"id":"changed_condition_source", "accept":false},
+    {"id":"condition_exception", "accept":false},
+    {"id":"downstream_quarantine", "accept":false},
+    {"id":"unmapped_dependency_drift", "accept":false}
+  ],
+  "semantic_scope": "The arithmetic predicate checks doubling on specific values; public API predicates check explicit expected outputs. No universal dependence proof.",
+  "reporting": "Report unchanged structural decisions and additional functional-contract decisions separately. No relabeling the original expected_handoff predicate."
+}

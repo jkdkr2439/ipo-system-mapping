@@ -1,0 +1,98 @@
+{
+  "schema": "ism/1",
+  "project": "packaging",
+  "source_digest": "e2a5dd75f5ee9e7ff5909dfeb026231711ef85e1c37f2af19a204024635bf865",
+  "processes": [
+    {
+      "id": "P0001",
+      "name": "Parse version",
+      "operation": "Parse version",
+      "goal": "Check the declared producer-to-consumer argument handoff",
+      "frame": "PEP 440 / packaging 26.2 / prereleases explicitly false",
+      "authorship": "Reviewed experiment profile supplied by the authors; semantics not inferred",
+      "invariants": [
+        "Source revision and data projection remain fixed",
+        "Observed delivery does not imply semantic use"
+      ],
+      "level": 1,
+      "parent": null,
+      "inputs": [],
+      "outputs": [
+        "D0001"
+      ],
+      "sources": [
+        {
+          "file": "packaging/version.py",
+          "symbol": "Version.__init__",
+          "start": 404,
+          "end": 452,
+          "sha256": "635693b717b7b27db138c6b905d23ce7e01c1eec9b6da9ce56412fbd24510bc2",
+          "ast_sha256": "930a4676639faf9a3bc57f21c51fefe0bb3457157c03ad871d7d4ee7ffb75d97",
+          "commit": null
+        }
+      ]
+    },
+    {
+      "id": "P0002",
+      "name": "Check version constraint",
+      "operation": "Check version constraint",
+      "goal": "Check the declared producer-to-consumer argument handoff",
+      "frame": "PEP 440 / packaging 26.2 / prereleases explicitly false",
+      "authorship": "Reviewed experiment profile supplied by the authors; semantics not inferred",
+      "invariants": [
+        "Source revision and data projection remain fixed",
+        "Observed delivery does not imply semantic use"
+      ],
+      "level": 1,
+      "parent": null,
+      "inputs": [
+        "D0001"
+      ],
+      "outputs": [
+        "D0002"
+      ],
+      "sources": [
+        {
+          "file": "packaging/specifiers.py",
+          "symbol": "SpecifierSet.contains",
+          "start": 1742,
+          "end": 1785,
+          "sha256": "31fa7c6af420d25568b75eeda3d955281b590f516c5814c8b681b0154677c2d8",
+          "ast_sha256": "622c9e21657d53845f25b019322568d6420f7ece7c31c1120609d75f3ec97944",
+          "commit": null
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "id": "D0001",
+      "meaning": "Normalized version value",
+      "origin": "packaging producer invocation",
+      "version": "1",
+      "frame": "PEP 440 / packaging 26.2 / prereleases explicitly false",
+      "type": "Version",
+      "projection": "str(Version)"
+    },
+    {
+      "id": "D0002",
+      "meaning": "Consumer return value",
+      "origin": "packaging consumer invocation",
+      "version": "1",
+      "frame": "PEP 440 / packaging 26.2 / prereleases explicitly false",
+      "type": "JSON"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E0001",
+      "source": "P0001",
+      "target": "P0002",
+      "kind": "data",
+      "data": "D0001",
+      "condition": "Producer return value bound to the declared consumer argument in this scenario",
+      "claim": "DECLARED"
+    }
+  ],
+  "history": []
+}

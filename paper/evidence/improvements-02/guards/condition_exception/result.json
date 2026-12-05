@@ -1,0 +1,35 @@
+{
+  "case": "condition_exception",
+  "expected_accept": false,
+  "accepted": false,
+  "reason": "CONDITION_EXCEPTION",
+  "quarantine_blocked": null,
+  "condition_results": [
+    {
+      "process": "P0001",
+      "invocation": "aab68f02b2824abfa555305964afef14:0",
+      "artifact": "7710ab9a21c9247ac700a4d6c2d91a54e864d03380a23b76df62cc749fd925ea",
+      "conditions": [],
+      "status": "NOT_REQUESTED"
+    },
+    {
+      "process": "P0002",
+      "invocation": "aab68f02b2824abfa555305964afef14:1",
+      "artifact": "a5c552ebbb921d4a9a049829a235d2d127b856d10fc4bcf58b34d51fcdaf7cdb",
+      "conditions": [
+        {
+          "id": "equals",
+          "frame": "integer-record/1",
+          "symbol": "raises_error",
+          "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+          "expected_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+          "status": "FAILED",
+          "reason": "RuntimeError"
+        }
+      ],
+      "status": "FAILED"
+    }
+  ],
+  "source_envelope_files": 2,
+  "mapped_ast_files": 1
+}

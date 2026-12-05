@@ -1,0 +1,136 @@
+{
+  "schema": "ism/1",
+  "project": "Guarded authored workflow",
+  "source_digest": "8c10ba6e73e44c2cbfbc72dacc525bba9986989205c693aaefd351e7f5dd24fd",
+  "processes": [
+    {
+      "id": "P0001",
+      "name": "Produce record",
+      "operation": "Produce record",
+      "goal": "Check the declared producer-to-consumer argument handoff",
+      "frame": "integer-record/1",
+      "authorship": "Reviewed experiment profile supplied by the authors; semantics not inferred",
+      "invariants": [
+        "Source revision and data projection remain fixed",
+        "Observed delivery does not imply semantic use"
+      ],
+      "level": 1,
+      "parent": null,
+      "inputs": [],
+      "outputs": [
+        "D0001"
+      ],
+      "sources": [
+        {
+          "file": "src/workflow.py",
+          "symbol": "produce",
+          "start": 2,
+          "end": 3,
+          "sha256": "7261d007318b374a4b498ac6ba6a2d7894142de8f7a3dce6d354ae37c6aefda6",
+          "ast_sha256": "0dd7ca403e51fa2c30183b092b9191fc41bc7a10745e0f63ad444ccc24e99b81",
+          "commit": null
+        }
+      ]
+    },
+    {
+      "id": "P0002",
+      "name": "Consume record",
+      "operation": "Consume record",
+      "goal": "Check the declared producer-to-consumer argument handoff",
+      "frame": "integer-record/1",
+      "authorship": "Reviewed experiment profile supplied by the authors; semantics not inferred",
+      "invariants": [
+        "Source revision and data projection remain fixed",
+        "Observed delivery does not imply semantic use"
+      ],
+      "level": 1,
+      "parent": null,
+      "inputs": [
+        "D0001"
+      ],
+      "outputs": [
+        "D0002"
+      ],
+      "sources": [
+        {
+          "file": "src/workflow.py",
+          "symbol": "consume",
+          "start": 6,
+          "end": 9,
+          "sha256": "7261d007318b374a4b498ac6ba6a2d7894142de8f7a3dce6d354ae37c6aefda6",
+          "ast_sha256": "dcc3e540dc119cbd214e64d2651afcc7f37ffead669d88eeef3ecebf93069026",
+          "commit": null
+        }
+      ]
+    },
+    {
+      "id": "P0003",
+      "name": "Retain scalar",
+      "operation": "Consume record",
+      "goal": "Check the declared producer-to-consumer argument handoff",
+      "frame": "integer-record/1",
+      "authorship": "Reviewed experiment profile supplied by the authors; semantics not inferred",
+      "invariants": [
+        "Source revision and data projection remain fixed",
+        "Observed delivery does not imply semantic use"
+      ],
+      "level": 1,
+      "parent": null,
+      "inputs": [
+        "D0002"
+      ],
+      "outputs": [],
+      "sources": [
+        {
+          "file": "src/workflow.py",
+          "symbol": "retain",
+          "start": 16,
+          "end": 17,
+          "sha256": "7261d007318b374a4b498ac6ba6a2d7894142de8f7a3dce6d354ae37c6aefda6",
+          "ast_sha256": "fec4ccba469b80cf84a452671f45c863aab5b1cbfb7ea22868b0c008438fa9a5",
+          "commit": null
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "id": "D0001",
+      "meaning": "Integer record",
+      "origin": "Guarded authored workflow producer invocation",
+      "version": "1",
+      "frame": "integer-record/1",
+      "type": "dict",
+      "projection": "canonical-json"
+    },
+    {
+      "id": "D0002",
+      "meaning": "Consumer return value",
+      "origin": "Guarded authored workflow consumer invocation",
+      "version": "1",
+      "frame": "integer-record/1",
+      "type": "JSON"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E0001",
+      "source": "P0001",
+      "target": "P0002",
+      "kind": "data",
+      "data": "D0001",
+      "condition": "Producer return value bound to the declared consumer argument in this scenario",
+      "claim": "DECLARED"
+    },
+    {
+      "id": "E0002",
+      "source": "P0002",
+      "target": "P0003",
+      "data": "D0002",
+      "kind": "data",
+      "condition": "Only condition-approved output may reach the next guarded consumer",
+      "claim": "DECLARED"
+    }
+  ],
+  "history": []
+}

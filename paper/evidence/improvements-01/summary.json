@@ -1,0 +1,720 @@
+{
+  "schema": "ism-improvement-campaign/1",
+  "status": "PASS",
+  "protocol_sha256": "d87665cdbe65e0ac8df35fbb01a89bce779ea5886db5699a2f44f5779297361b",
+  "guards": [
+    {
+      "case": "valid_output",
+      "expected_accept": true,
+      "accepted": true,
+      "reason": null,
+      "quarantine_blocked": null,
+      "condition_results": [
+        {
+          "process": "P0001",
+          "invocation": "39eb5ef72bfb4cdbb2204a03df089d7c:0",
+          "artifact": "e2d60ea09de3683c77d04455affdf10aad08c0fa310e16687a118ea9baeadefb",
+          "conditions": [],
+          "status": "NOT_REQUESTED"
+        },
+        {
+          "process": "P0002",
+          "invocation": "39eb5ef72bfb4cdbb2204a03df089d7c:1",
+          "artifact": "dddc21f1b7121a5ef3e480cb60a6f6f730ce570e5d70e3ba3b69523638628de8",
+          "conditions": [
+            {
+              "id": "equals",
+              "frame": "integer-record/1",
+              "symbol": "equals_expected",
+              "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+              "expected_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+              "status": "PASSED"
+            }
+          ],
+          "status": "CHECKED_ON_CASE"
+        }
+      ],
+      "source_envelope_files": 2,
+      "mapped_ast_files": 1
+    },
+    {
+      "case": "ignored_input",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "OUTPUT_CONDITION_FAILED",
+      "quarantine_blocked": null,
+      "condition_results": [
+        {
+          "process": "P0001",
+          "invocation": "074f1ed435cf4f1dbdbfddf9918f05ed:0",
+          "artifact": "2cfe1ab3e3d85aaacb2e6671ef25eb2f30bdded0cc40e6465ec54b4231cdfaee",
+          "conditions": [],
+          "status": "NOT_REQUESTED"
+        },
+        {
+          "process": "P0002",
+          "invocation": "074f1ed435cf4f1dbdbfddf9918f05ed:1",
+          "artifact": "d2e00895fc6b11ac6734a45ec0a59d17ee983924f3885297f47db4b4e15e8406",
+          "conditions": [
+            {
+              "id": "equals",
+              "frame": "integer-record/1",
+              "symbol": "equals_expected",
+              "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+              "expected_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+              "status": "FAILED"
+            }
+          ],
+          "status": "FAILED"
+        }
+      ],
+      "source_envelope_files": 2,
+      "mapped_ast_files": 1
+    },
+    {
+      "case": "wrong_condition_frame",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "CONDITION_FRAME",
+      "quarantine_blocked": null,
+      "condition_results": [
+        {
+          "process": "P0001",
+          "invocation": "9fadb886a4304c6aa84c04da91fb4a2f:0",
+          "artifact": "de84c2e617395c34f6b216c31eeb2acef68e2117281974f3aadc25d00709dd31",
+          "conditions": [],
+          "status": "NOT_REQUESTED"
+        }
+      ],
+      "source_envelope_files": 2,
+      "mapped_ast_files": 1
+    },
+    {
+      "case": "changed_condition_source",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "CONDITION_SOURCE_CHANGED",
+      "quarantine_blocked": null,
+      "condition_results": [
+        {
+          "process": "P0001",
+          "invocation": "7d0323b845064899b245e16840194a3f:0",
+          "artifact": "533a508e560c0fe09205ea1bbdfc86133b4f190edd1a442777690a19602ba072",
+          "conditions": [],
+          "status": "NOT_REQUESTED"
+        }
+      ],
+      "source_envelope_files": 2,
+      "mapped_ast_files": 1
+    },
+    {
+      "case": "condition_exception",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "CONDITION_EXCEPTION",
+      "quarantine_blocked": null,
+      "condition_results": [
+        {
+          "process": "P0001",
+          "invocation": "1dc0897d2fd3419c913c56c0e3ec6fbc:0",
+          "artifact": "fbcc3ef5b7c9a445a241e4ad9bce6e62256d17f25bda768a5f8f299980363297",
+          "conditions": [],
+          "status": "NOT_REQUESTED"
+        },
+        {
+          "process": "P0002",
+          "invocation": "1dc0897d2fd3419c913c56c0e3ec6fbc:1",
+          "artifact": "e2a44e2213847a866d638552d9519cc5eaf220dfef2ef8231f4735a50e48bed9",
+          "conditions": [
+            {
+              "id": "equals",
+              "frame": "integer-record/1",
+              "symbol": "raises_error",
+              "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+              "expected_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+              "status": "FAILED",
+              "reason": "RuntimeError"
+            }
+          ],
+          "status": "FAILED"
+        }
+      ],
+      "source_envelope_files": 2,
+      "mapped_ast_files": 1
+    },
+    {
+      "case": "downstream_quarantine",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "OUTPUT_CONDITION_FAILED",
+      "quarantine_blocked": true,
+      "condition_results": [
+        {
+          "process": "P0001",
+          "invocation": "5d534a9cd96943679a2b9ebbe3bbbaee:0",
+          "artifact": "332b9b66cb847f8cbdd117e57f8446df4af900832650e133647f5bcc67d7507b",
+          "conditions": [],
+          "status": "NOT_REQUESTED"
+        },
+        {
+          "process": "P0002",
+          "invocation": "5d534a9cd96943679a2b9ebbe3bbbaee:1",
+          "artifact": "c3eed5022c5d43015950d815e8d5d53aa277b187fd1d5e9260e32f09cbc8c165",
+          "conditions": [
+            {
+              "id": "equals",
+              "frame": "integer-record/1",
+              "symbol": "equals_expected",
+              "source_sha256": "9b41fcb0b70bd9b840943ed46b717a38edf378d78af87d7bbc307f32048a7864",
+              "expected_sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+              "status": "FAILED"
+            }
+          ],
+          "status": "FAILED"
+        }
+      ],
+      "source_envelope_files": 2,
+      "mapped_ast_files": 1
+    },
+    {
+      "case": "unmapped_dependency_drift",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "STALE_SOURCE",
+      "quarantine_blocked": null,
+      "condition_results": [
+        {
+          "process": "P0001",
+          "invocation": "2ad19af084b34509838ed408e300581f:0",
+          "artifact": "91a74464ff49b915184121bfe0192845d82c710857c2a71b1b4abc6366957e3f",
+          "conditions": [],
+          "status": "NOT_REQUESTED"
+        }
+      ],
+      "source_envelope_files": 2,
+      "mapped_ast_files": 1
+    }
+  ],
+  "workflows": [
+    {
+      "subject": "packaging",
+      "case": 0,
+      "input": [
+        "1.0",
+        ">=1,<2",
+        true
+      ],
+      "expected": true,
+      "actual": true,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 1,
+      "input": [
+        "1.5",
+        ">=1,<2",
+        true
+      ],
+      "expected": true,
+      "actual": true,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 2,
+      "input": [
+        "2.0",
+        ">=1,<2",
+        false
+      ],
+      "expected": false,
+      "actual": false,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 3,
+      "input": [
+        "0.9",
+        ">=1,<2",
+        false
+      ],
+      "expected": false,
+      "actual": false,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 4,
+      "input": [
+        "1.2.3",
+        "==1.2.*",
+        true
+      ],
+      "expected": true,
+      "actual": true,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 5,
+      "input": [
+        "1.3",
+        "==1.2.*",
+        false
+      ],
+      "expected": false,
+      "actual": false,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 6,
+      "input": [
+        "2.1",
+        "~=2.0",
+        true
+      ],
+      "expected": true,
+      "actual": true,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 7,
+      "input": [
+        "3.0",
+        "~=2.0",
+        false
+      ],
+      "expected": false,
+      "actual": false,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 8,
+      "input": [
+        "1.0.post1",
+        ">=1",
+        true
+      ],
+      "expected": true,
+      "actual": true,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 9,
+      "input": [
+        "1.0a1",
+        ">=1",
+        false
+      ],
+      "expected": false,
+      "actual": false,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 10,
+      "input": [
+        "1.0+local",
+        "==1.0",
+        true
+      ],
+      "expected": true,
+      "actual": true,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "packaging",
+      "case": 11,
+      "input": [
+        "1.2",
+        "!=1.2",
+        false
+      ],
+      "expected": false,
+      "actual": false,
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 0,
+      "input": [
+        2,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 1,
+      "input": [
+        3,
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        1,
+        2
+      ],
+      "actual": [
+        0,
+        1,
+        2
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 2,
+      "input": [
+        4,
+        3,
+        0
+      ],
+      "expected": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "actual": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 3,
+      "input": [
+        5,
+        1,
+        4
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 4,
+      "input": [
+        6,
+        2,
+        5
+      ],
+      "expected": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "actual": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 5,
+      "input": [
+        7,
+        6,
+        1
+      ],
+      "expected": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "actual": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 6,
+      "input": [
+        8,
+        0,
+        7
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 7,
+      "input": [
+        9,
+        4,
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "actual": [
+        4
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 8,
+      "input": [
+        10,
+        7,
+        2
+      ],
+      "expected": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "actual": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 9,
+      "input": [
+        11,
+        1,
+        10
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 10,
+      "input": [
+        12,
+        11,
+        0
+      ],
+      "expected": [
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "actual": [
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    },
+    {
+      "subject": "networkx",
+      "case": 11,
+      "input": [
+        13,
+        3,
+        9
+      ],
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "actual": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "functional_correct": true,
+      "handoff": "SATISFIED",
+      "guarded_status": "SATISFIED",
+      "events": 3
+    }
+  ],
+  "harness_source": "e9ad0b35b96bcc45688fb8cc2a6b213e4f1c7c1624d55c7db4882cd2d8eb00fc",
+  "interpretation": "Case-specific output predicates and an expanded source envelope; no general semantic proof."
+}

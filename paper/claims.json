@@ -1,0 +1,39 @@
+{
+  "campaign": "paper/evidence/public-03",
+  "improvements": "paper/evidence/improvements-03",
+  "reproduction": "paper/evidence/reproduction.json",
+  "claims": [
+    {
+      "claim": "15 case confusion table",
+      "source": "paper/evidence/public-03/summary.json",
+      "field": "confusion"
+    },
+    {
+      "claim": "24 public workflows",
+      "source": "paper/evidence/public-03/summary.json",
+      "field": "workflows"
+    },
+    {
+      "claim": "Output guards and quarantine",
+      "source": "paper/evidence/improvements-03/summary.json",
+      "field": "guards"
+    },
+    {
+      "claim": "Guarded public workflows",
+      "source": "paper/evidence/improvements-03/summary.json",
+      "field": "workflows"
+    },
+    {
+      "claim": "Clean replay",
+      "source": "paper/evidence/reproduction.json"
+    }
+  ],
+  "not_claimed": [
+    "Full architecture recovery",
+    "General semantic dependence",
+    "Novelty priority",
+    "Efficiency superiority",
+    "Independent replication",
+    "Venue acceptance"
+  ]
+}
